@@ -2,7 +2,6 @@ name: 🇺🇸 English
 
 # General Messages
 general_1: "» Reply to a user's message, or give a username/user ID."
-general_2: "» Something went wrong while processing your query.\n\nException: <code>{0}</code>"
 general_3: "You're an anonymous admin in this chat. Switch back to your user account to use me."
 general_4: "» You don't have permission to manage this chat.\n\nReload the admin cache with /reload"
 
@@ -34,7 +33,6 @@ start_2: "🎉 **Hey {0}! I'm Ninja Secret!**\n\n🤫 Your friendly secret messa
 start_3: "🥷 **Welcome to the ninja dojo!**\n\nHey {0}, thanks for adding me to **{1}**.\n\nI'm **{2}**, your whisper ninja! 🤫\n\n💭 **Quick try:**\n`@{2} pizza party! @alice,@bob`\n\n⭐ **Let's go!**"
 start_4: "» {0} is up and running, all good."
 start_5: "» Something went wrong while starting the bot."
-start_6: "» {0} is online now.\n\nThanks for adding me to {1}."
 
 # Help Messages
 help_1: "Tap the buttons below for more info. If something's broken, you can ask in our support chat.\n\nAll commands can be used with :"
@@ -50,8 +48,6 @@ gstats_2: "No stats yet — chat with {0} first, then check back."
 gstats_3: "<u>**Global stats for {0}:”**</u>\n\n🙋‍♀️ **Users:** {1}\n👥 **Chats:** {2}\n💬 **Queries:** {3}\n\n🔥 **Most active:** {4}\n**Count:** {5}\n\n💾 **Top user:** {6}"
 
 # Admin Messages
-admin_1: "» Nothing's running right now."
-admin_2: "» Request handled by {0}."
 
 # Auth Messages
 auth_1: "You can only have 25 people on your group's authorized list (AUL)."
@@ -64,25 +60,12 @@ auth_7: "**Authorized list (AUL):**\n\n"
 auth_8: "┗ Added by:-"
 
 # Language Messages
-setting_1: "⚙️ **Bot settings**\n\n🖇**Group:** {0}\n🔖**Group ID:** `{1}`\n💭**Language:** {2}\n\n✅ **Auth users:** {3}\n👮‍♀️ **Admins only:** {4}\n👨‍⚖️ **Admin command:** {5}"
-setting_5: "No authorized users yet\n\nYou can let any non-admin use my commands with /auth, and remove them with /unauth"
-setting_14: "non-admins"
-setting_15: "off"
-setting_16: "on"
-setting_17: "admins"
-setting_18: "everyone"
-setting_19: "admins only"
 
 # Button Messages
 BACK_BUTTON: "⬅ Back"
 BACK_PAGE: "◁"
 NEXT_PAGE: "▷"
 CLOSE_BUTTON: "✯ Close ✯"
-CLOSEMENU_BUTTON: "🗑 Close menu"
-SUPPORT_BUTTON: "Support"
-STATS_BUTTON: "📊 Stats"
-SETTINGS_BUTTON: "⚙ Settings"
-LANGUAGE_BUTTON: "🌐 Language"
 
 # Stats Button Messages
 SA_B_1: "📊 All stats"
@@ -90,14 +73,8 @@ SA_B_2: "🤖 Bot stats"
 SA_B_3: "📈 All stats"
 
 # Error Messages
-error_1: "» Something went wrong with that request."
-error_2: "» Try again in a bit."
-error_3: "» Didn't find that command."
 
 # Ban/Unban Messages
-gban_reason: "You need to give both a username and a reason for the bot to gban someone!"
-ungban_reason: "Same as when you gban'd!\nThe bot needs a username and a reason to unban someone."
-too_short: "Haha!!\nIf you think you can gban someone with a silly reason, think about whether the bot owner is that easy to fool!!"
 
 # GBan Messages
 gban_1: "» Why would you gban yourself, buddy?"
@@ -137,61 +114,31 @@ log_2: "Logging's on."
 log_3: "Logging's off."
 
 # Block Messages
-block_1: "» {0} is already blocked from the bot."
-block_2: "» Added {0} to the blocked list."
-block_3: "» {0} isn't on the blocked list."
-block_4: "» Removed {0} from the blocked list."
 block_5: "» No blocked users found."
 block_6: "» Getting the blocked list..."
 block_7: "<b>😫 Blocked users:</b>\n\n"
 
 # Server Messages
 server_1: "» Couldn't pull the logs."
-server_2: "Make sure your Heroku API key and app name are set up right."
-server_3: "Checking for updates..."
-server_4: "Git command error."
-server_5: "That git repo isn't valid."
-server_6: "» The bot is already up to date."
-server_7: "» Bot updated! Now give it a few minutes to restart and pick up the changes."
 server_8: "{0} is restarting...\n\nYou can start using it again in about 15-20 seconds."
-server_9: "Something went wrong, check the logs."
-server_10: "An exception happened in the updater: <code>{0}</code>"
 
 # Broadcast Messages
-broadcast_1: "» Broadcast started! It should take around {0} seconds to finish."
-broadcast_2: "» Assistant {0} is broadcasting your message now."
-broadcast_3: "**Broadcast done**\n\n**Sent to:** {0} chats\n**Failed:** {1} chats\n**Time taken:** {2}"
-broadcast_4: "» Global broadcast mode is already on."
-broadcast_5: "» Reply to a message to broadcast it."
 
 # Additional Broadcast Messages
 broad_1: "» Starting the broadcast..."
 broad_2: "<b>Example:</b>\n\n/broadcast [message or reply to a message]"
 broad_3: "» Broadcast to {0} chats, with {1} pins from the bot."
 broad_4: "» Broadcast to {0} users."
-broad_5: "» Starting the assistant broadcast..."
-broad_6: "➻ Assistant broadcast:\n\n"
-broad_7: "↬ Assistant {0} broadcasted in {1} chats."
 broad_8: "» Give me some text to broadcast first."
 
 # MongoDB Messages
-mongo_1: "MongoDB URL checks out and the connection is good ✅"
-mongo_2: "Couldn't connect to MongoDB: {0}"
-mongo_3: "That MongoDB URL doesn't look right 💔"
 
 # Info Messages
-info_1: "» Getting user info..."
-info_2: "**User info**\n\n**Name:** {0}\n**Username:** {1}\n**User ID:** `{2}`\n**Mention:** {3}"
 
 # Start Button Messages
 S_B_1: "🥀 Add me 🥀"
-S_B_2: "🥀 Support 🥀"
 S_B_3: "➕ Add me to your group ➕"
 S_B_4: "🥀 Help & commands 🥀"
-S_B_5: "🥀 Owner 🥀"
-S_B_6: "🥀 Channel 🥀"
-S_B_7: "🥀 Source 🥀"
-S_B_8: "🥀 YouTube 🥀"
 S_B_9: "🥀 Support 🥀"
 
 # Sudo Messages
