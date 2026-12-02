@@ -17,6 +17,7 @@ from NinjaSecret.utils.whisper_utils import (
     format_user_stats,
     NINJA_EMOJIS
 )
+from strings.font import safe_mbold
 from config import BANNED_USERS, OWNER_ID
 
 logger = LOGGER(__name__)
@@ -33,7 +34,8 @@ async def whisper_start(client, message: Message):
         stats = await get_user_whisper_stats(user_id)
 
         # Create welcome message
-        welcome_text = f"""{NINJA_EMOJIS['ninja']} *Ninja appears in the shadows*
+        ninja_line = f"{NINJA_EMOJIS['ninja']} *" + safe_mbold("The ninja shows up") + "*"
+        welcome_text = f"""{ninja_line}
 
 🎉 **Hey there, {username}! I'm Ninja Secret!**
 
@@ -44,9 +46,9 @@ Drop private messages in any chat without anyone knowing.
 🎯 Send secrets to specific people only
 💀 Messages that vanish after reading
 ⏰ Timed secrets that self-destruct
-🌙 Stealth multi-target secrets made easy
+🌙 Multi-target secrets made easy
 
-Ready to go stealth? {NINJA_EMOJIS['scroll']}"""
+Ready when you are {NINJA_EMOJIS['scroll']}"""
 
         # Show stats if user has used the bot before
         if stats.get('secrets_sent', 0) > 0 or stats.get('secrets_received', 0) > 0:
@@ -103,31 +105,31 @@ def create_whisper_start_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup([
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['shuriken']} {NINJA_EMOJIS['thought']} Send Secret",
+                f"{NINJA_EMOJIS['shuriken']} {NINJA_EMOJIS['thought']} {safe_mbold('Send a secret')}",
                 switch_inline_query_current_chat=""
             ),
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['ninja']} Quick Learn",
+                f"{NINJA_EMOJIS['ninja']} {safe_mbold('Quick learn')}",
                 callback_data="whisper_tutorial"
             )
         ],
         [
             InlineKeyboardButton(
-                f"⚙️ {NINJA_EMOJIS['scroll']} My Dojo",
+                f"⚙️ {NINJA_EMOJIS['scroll']} {safe_mbold('Your settings')}",
                 callback_data="whisper_settings"
             ),
             InlineKeyboardButton(
-                f"📊 {NINJA_EMOJIS['shuriken']} Secret Stats",
+                f"📊 {NINJA_EMOJIS['shuriken']} {safe_mbold('Secret stats')}",
                 callback_data="whisper_stats"
             )
         ],
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['stealth']} {NINJA_EMOJIS['sparkles']} Stealth Modes",
+                f"{NINJA_EMOJIS['stealth']} {NINJA_EMOJIS['sparkles']} {safe_mbold('Fun styles')}",
                 callback_data="whisper_styles"
             ),
             InlineKeyboardButton(
-                f"💬 {NINJA_EMOJIS['scroll']} Help Scroll",
+                f"💬 {NINJA_EMOJIS['scroll']} {safe_mbold('Help')}",
                 callback_data="whisper_help"
             )
         ]
@@ -137,6 +139,6 @@ def create_whisper_start_keyboard() -> InlineKeyboardMarkup:
 def get_whisper_integration_button() -> InlineKeyboardButton:
     """Get button to add to existing start command"""
     return InlineKeyboardButton(
-        f"{NINJA_EMOJIS['ninja']} {NINJA_EMOJIS['whisper']} Ninja Mode",
+        f"{NINJA_EMOJIS['ninja']} {NINJA_EMOJIS['whisper']} {safe_mbold('Secrets')}",
         callback_data="whisper_dashboard"
     )

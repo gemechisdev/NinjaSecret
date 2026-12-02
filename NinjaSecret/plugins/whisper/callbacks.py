@@ -9,6 +9,7 @@ from pyrogram import filters, enums
 from pyrogram.types import CallbackQuery, InlineKeyboardMarkup, InlineKeyboardButton
 
 from NinjaSecret import app
+from strings.font import safe_mbold
 from NinjaSecret.logging import LOGGER
 from NinjaSecret.mongo.whisperdb import (
     get_whisper,
@@ -365,7 +366,7 @@ async def handle_whisper_targets(client, callback_query: CallbackQuery, _):
         info_text = f"{_['whisper_target_info']}\n\n"
 
         if any(t.get('type') == 'all' for t in targets):
-            info_text += f"{_['whisper_for_everyone_jungle']}\n"
+            info_text += f"{_['whisper_for_everyone']}\n"
         else:
             info_text += f"{_['whisper_targets_label'].format(target_display)}\n"
 
@@ -382,7 +383,7 @@ async def handle_whisper_targets(client, callback_query: CallbackQuery, _):
         # Timer info is now displayed on the inline message itself (updated every 5 seconds)
         # so we don't need to show it in the callback alert anymore
 
-        info_text += f"\n{_['whisper_monkey_secured']}"
+        info_text += f"\n{_['whisper_ninja_secured']}"
 
         await callback_query.answer(info_text, show_alert=True)
 
@@ -440,7 +441,7 @@ async def handle_stats(client, callback_query: CallbackQuery, _):
         stats_text += f"\n{_['whisper_total_received'].format(stats.get('secrets_received', 0))}"
         stats_text += f"\n{_['whisper_burn_used'].format(stats.get('secrets_burned', 0))}"
         stats_text += f"\n{_['whisper_timed_sent'].format(stats.get('secrets_timed', 0))}"
-        stats_text += f"\n{_['whisper_monkeys_reached'].format(stats.get('total_targets_reached', 0))}"
+        stats_text += f"\n{_['whisper_ninjas_reached'].format(stats.get('total_targets_reached', 0))}"
 
         keyboard = create_stats_keyboard(user_id)
 
@@ -536,7 +537,7 @@ async def handle_styles(client, callback_query: CallbackQuery, _):
         styles_keyboard = InlineKeyboardMarkup([
             [
                 InlineKeyboardButton(
-                    f"{NINJA_EMOJIS['lightning']} {NINJA_EMOJIS['thought']} Try Styles",
+                    f"{NINJA_EMOJIS['lightning']} {NINJA_EMOJIS['thought']} {safe_mbold('Try a style')}",
                     switch_inline_query_current_chat="@ninjasecretbot test message @me !vip"
                 )
             ],
@@ -586,11 +587,11 @@ async def handle_help(client, callback_query: CallbackQuery, _):
         help_keyboard = InlineKeyboardMarkup([
             [
                 InlineKeyboardButton(
-                    f"{NINJA_EMOJIS['ninja']} Tutorial",
+                    f"{NINJA_EMOJIS['ninja']} {safe_mbold('Tutorial')}",
                     callback_data="whisper_tutorial"
                 ),
                 InlineKeyboardButton(
-                    f"{NINJA_EMOJIS['stealth']} Styles Guide",
+                    f"{NINJA_EMOJIS['stealth']} {safe_mbold('Fun styles')}",
                     callback_data="whisper_styles"
                 )
             ],
@@ -690,7 +691,7 @@ Here are your last {len(recent_targets)} secret recipients (most recent first):
                 recent_text += f"{i}. {display_name} ({target_info})\n"
             
             recent_text += f"""
-{NINJA_EMOJIS['shuriken']} **Quick Send:**
+{NINJA_EMOJIS['shuriken']} **{safe_mbold('Quick send')}:**
 Click any button below to send a secret to that target!"""
         
         # Create buttons for recent targets
@@ -807,12 +808,12 @@ async def handle_full_stats(client, callback_query: CallbackQuery, _):
         stats_text += f"\n{_['whisper_total_received'].format(stats.get('secrets_received', 0))}"
         stats_text += f"\n{_['whisper_burn_used'].format(stats.get('secrets_burned', 0))}"
         stats_text += f"\n{_['whisper_timed_sent'].format(stats.get('secrets_timed', 0))}"
-        stats_text += f"\n{_['whisper_monkeys_reached'].format(stats.get('total_targets_reached', 0))}"
+        stats_text += f"\n{_['whisper_ninjas_reached'].format(stats.get('total_targets_reached', 0))}"
 
         keyboard = InlineKeyboardMarkup([
             [
                 InlineKeyboardButton(
-                    f"🏠 ʜᴏᴍᴇ ᴛʀᴇᴇ {NINJA_EMOJIS['shuriken']}",
+                    f"🏠 {safe_mbold('Home')} {NINJA_EMOJIS['shuriken']}",
                     callback_data="whisper_dashboard"
                 )
             ]

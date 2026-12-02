@@ -10,6 +10,7 @@ from typing import List, Dict, Optional, Tuple
 from pyrogram import enums
 from pyrogram.types import InlineKeyboardButton, InlineKeyboardMarkup, InlineQueryResultArticle, InputTextMessageContent
 from strings import get_string
+from strings.font import safe_mbold
 from NinjaSecret.utils.whisper_card import whisper_card, modifiers_from_settings
 
 # Ninja-themed emojis and styling
@@ -56,9 +57,9 @@ def char_length(s: str) -> int:
 # Telegram callback answer text limit
 TELEGRAM_CALLBACK_LIMIT = 200
 
-# Maximum timer suffix format: "\n⏰ 999ᴅ 23ʜ left" (uses Unicode small caps from get_time_remaining_text)
+# Maximum timer suffix format: "\n⏰ 999d 23h left"
 # Calculated using char_length() = 16 UTF-16 units
-MAX_TIMER_SUFFIX = "\n⏰ 999ᴅ 23ʜ left"
+MAX_TIMER_SUFFIX = "\n⏰ 999d 23h left"
 
 
 def get_max_whisper_content_length(modifiers: Dict = None) -> int:
@@ -69,7 +70,7 @@ def get_max_whisper_content_length(modifiers: Dict = None) -> int:
     
     Dynamic overhead calculation:
     - Style/burn prefix ("💀 ", "👑 ", "💕 "): 3 UTF-16 units
-    - Timer suffix ("\n⏰ 999ᴅ 23ʜ left"): 16 UTF-16 units max
+    - Timer suffix ("\n⏰ 999d 23h left"): 16 UTF-16 units max
     
     Args:
         modifiers: Dictionary of modifiers (style, burn_after_reading, timer, etc.)
@@ -88,8 +89,8 @@ def get_max_whisper_content_length(modifiers: Dict = None) -> int:
         overhead += char_length("💀 ")  # = 3 UTF-16 units
     
     # Account for timer suffix: "\n⏰ {time} left"
-    # Maximum format: "999ᴅ 23ʜ" (days + hours with Unicode small caps)
-    # Full max suffix: "\n⏰ 999ᴅ 23ʜ left" = 16 UTF-16 units
+    # Maximum format: "999d 23h" (days + hours)
+    # Full max suffix: "\n⏰ 999d 23h left" = 16 UTF-16 units
     if modifiers.get('timer'):
         overhead += char_length(MAX_TIMER_SUFFIX)  # = 16 UTF-16 units
     
@@ -314,15 +315,15 @@ def parse_whisper_command(text: str) -> Tuple[Optional[str], Optional[str], Dict
 def format_targets_display(targets: List[Dict], max_display: int = 3) -> str:
     """Format targets for display in messages with clickable mentions"""
     if not targets:
-        return "ɴᴏ ᴛᴀʀɢᴇᴛs"
+        return "no targets"
 
     for target in targets:
         if target.get("type") == "all":
-            return "ᴇᴠᴇʀʏᴏɴᴇ"
+            return "everyone"
 
     target_names = []
     for target in targets[:max_display]:
-        display_name = target.get("display_name", target.get("value", "ᴜɴᴋɴᴏᴡɴ"))
+        display_name = target.get("display_name", target.get("value", "unknown"))
 
         # Check multiple possible ID fields for clickable mention
         # Priority: resolved_id → target_id → user_id → id
@@ -347,7 +348,7 @@ def format_targets_display(targets: List[Dict], max_display: int = 3) -> str:
 
     if len(targets) > max_display:
         remaining = len(targets) - max_display
-        target_names.append(f"ᴀɴᴅ {remaining} ᴍᴏʀᴇ")
+        target_names.append(f"and {remaining} more")
 
     return " & ".join(target_names) if len(target_names) <= 2 else ", ".join(target_names[:-1]) + f" & {target_names[-1]}"
 
@@ -365,18 +366,18 @@ def get_time_remaining_text(expires_at: datetime) -> str:
     remaining = expires_at - datetime.utcnow()
 
     if remaining.total_seconds() <= 0:
-        return "ᴇxᴘɪʀᴇᴅ"
+        return "expired"
 
     if remaining.days > 0:
-        return f"{remaining.days}ᴅ {remaining.seconds // 3600}ʜ"
+        return f"{remaining.days}d {remaining.seconds // 3600}h"
     elif remaining.seconds >= 3600:
         hours = remaining.seconds // 3600
         minutes = (remaining.seconds % 3600) // 60
-        return f"{hours}ʜ {minutes}ᴍ"
+        return f"{hours}h {minutes}m"
     elif remaining.seconds >= 60:
         minutes = remaining.seconds // 60
         seconds = remaining.seconds % 60
-        return f"{minutes}ᴍ {seconds}s"
+        return f"{minutes}m {seconds}s"
     else:
         return f"{remaining.seconds}s"
 
@@ -438,9 +439,9 @@ def create_whisper_inline_result(whisper_id: str, content: str, targets: List[Di
         public_targets_str = content.get('public_targets', '')
         private_targets_str = content.get('private_targets', '')
         if public_targets_str and private_targets_str:
-            description_parts.append("ᴅᴜᴀʟ ᴍᴇssᴀɢᴇ: ᴅɪғғᴇʀᴇɴᴛ ᴛᴀʀɢᴇᴛs")
+            description_parts.append("Dual message: different targets")
         else:
-            description_parts.append("ᴅᴜᴀʟ ᴍᴇssᴀɢᴇ: ᴛᴀʀɢᴇᴛᴇᴅ")
+            description_parts.append("Dual message: targeted")
     
     if target_count == "∞":
         description_parts.append(language["whisper_inline_desc_everyone"])
@@ -495,18 +496,18 @@ def format_timer_display(seconds: int) -> str:
     """Format timer seconds to human readable"""
     if seconds >= 86400:
         days = seconds // 86400
-        return f"{days} ᴅᴀʏ{'s' if days != 1 else ''}"
+        return f"{days} day{'s' if days != 1 else ''}"
     elif seconds >= 3600:
         hours = seconds // 3600
         minutes = (seconds % 3600) // 60
         if minutes > 0:
-            return f"{hours}ʜ {minutes}ᴍ"
-        return f"{hours} ʜᴏᴜʀ{'s' if hours != 1 else ''}"
+            return f"{hours}h {minutes}m"
+        return f"{hours} hour{'s' if hours != 1 else ''}"
     elif seconds >= 60:
         minutes = seconds // 60
-        return f"{minutes} ᴍɪɴᴜᴛᴇ{'s' if minutes != 1 else ''}"
+        return f"{minutes} minute{'s' if minutes != 1 else ''}"
     else:
-        return f"{seconds} sᴇᴄᴏɴᴅ{'s' if seconds != 1 else ''}"
+        return f"{seconds} second{'s' if seconds != 1 else ''}"
 
 def create_whisper_posted_message(content: str, targets: List[Dict], modifiers: Dict, lang: str = "en") -> str:
     """Create the message that gets posted in chat"""
@@ -578,7 +579,7 @@ def create_timer_countdown_message(whisper_data: Dict, lang: str = "en") -> str:
         return None
     
     time_remaining = get_time_remaining_text(expires_at)
-    if time_remaining == "ᴇxᴘɪʀᴇᴅ":
+    if time_remaining == "expired":
         return None  # Let cleanup task handle expired whispers
     
     # Build message using the same format as create_whisper_posted_message
@@ -643,7 +644,7 @@ def create_whisper_keyboard(whisper_id: str) -> InlineKeyboardMarkup:
     buttons = [
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['shuriken']} ʀᴇᴀᴅ sᴇᴄʀᴇᴛ {NINJA_EMOJIS['thought']}",
+                f"{NINJA_EMOJIS['shuriken']} {safe_mbold('Read secret')} {NINJA_EMOJIS['thought']}",
                 callback_data=f"whisper_view_{whisper_id}"
             )
         ]
@@ -656,37 +657,37 @@ def create_dashboard_keyboard() -> InlineKeyboardMarkup:
     buttons = [
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['thought']} sᴇɴᴅ sᴇᴄʀᴇᴛ {NINJA_EMOJIS['shuriken']}",
+                f"{NINJA_EMOJIS['thought']} {safe_mbold('Send a secret')} {NINJA_EMOJIS['shuriken']}",
                 switch_inline_query_current_chat=""
             ),
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['ninja']} ǫᴜɪᴄᴋ ʟᴇᴀʀɴ",
+                f"{NINJA_EMOJIS['ninja']} {safe_mbold('Quick learn')}",
                 callback_data="whisper_tutorial"
             )
         ],
         [
             InlineKeyboardButton(
-                f"🎯 ʀᴇᴄᴇɴᴛ ᴛᴀʀɢᴇᴛs",
+                f"🎯 {safe_mbold('Recent people')}",
                 callback_data="whisper_recent_targets"
             ),
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['shuriken']} sᴇᴄʀᴇᴛ sᴛᴀᴛs",
+                f"{NINJA_EMOJIS['shuriken']} {safe_mbold('Secret stats')}",
                 callback_data="whisper_stats"
             )
         ],
         [
             InlineKeyboardButton(
-                f"⚙️ ᴍʏ ᴊᴜɴɢʟᴇ {NINJA_EMOJIS['scroll']}",
+                f"⚙️ {safe_mbold('Your settings')} {NINJA_EMOJIS['scroll']}",
                 callback_data="whisper_settings"
             ),
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['stealth']} ғᴜɴ ᴍᴏᴅᴇs",
+                f"{NINJA_EMOJIS['stealth']} {safe_mbold('Fun styles')}",
                 callback_data="whisper_styles"
             )
         ],
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['scroll']} ʜᴇʟᴘ ᴛʀᴇᴇ",
+                f"{NINJA_EMOJIS['scroll']} {safe_mbold('Help')}",
                 callback_data="whisper_help"
             )
         ]
@@ -718,11 +719,11 @@ def create_empty_query_keyboard() -> InlineKeyboardMarkup:
     buttons = [
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['lightning']} ᴛʀʏ ɴᴏᴡ {NINJA_EMOJIS['thought']}",
+                f"{NINJA_EMOJIS['lightning']} {safe_mbold('Try now')} {NINJA_EMOJIS['thought']}",
                 switch_inline_query_current_chat="secret message @username"
             ),
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['ninja']} ᴛᴜᴛᴏʀɪᴀʟ",
+                f"{NINJA_EMOJIS['ninja']} {safe_mbold('Tutorial')}",
                 callback_data="whisper_tutorial"
             )
         ]
@@ -831,18 +832,18 @@ def create_secret_revealed_text(content: str, sender_username: str, whisper_data
         targets = whisper_data.get("targets", [])
         unread_targets = [t for t in targets if not t.get("read_at")]
         if len(unread_targets) > 1:
-            burn_info = f"\n💀 ʙᴜʀɴs ᴡʜᴇɴ {len(unread_targets)-1} ᴍᴏʀᴇ ʀᴇᴀᴅ!"
+            burn_info = f"\n💀 Burns when {len(unread_targets)-1} more have read!"
         elif len(unread_targets) == 1:
-            burn_info = "\n💀 ʙᴜʀɴs ᴡʜᴇɴ 1 ᴍᴏʀᴇ ʀᴇᴀᴅs!"
+            burn_info = "\n💀 Burns when 1 more reads!"
         else:
-            burn_info = "\n💀 ᴛʜɪs ᴡᴀs ᴛʜᴇ ʟᴀsᴛ ʀᴇᴀᴅ - ᴍᴇssᴀɢᴇ ʙᴜʀɴᴇᴅ!"
+            burn_info = "\n💀 This was the last read - message burned!"
 
     if whisper_data.get("settings", {}).get("expires_at"):
         time_remaining = get_time_remaining_text(whisper_data["settings"]["expires_at"])
-        if time_remaining != "ᴇxᴘɪʀᴇᴅ":
-            timer_info = f"\n{NINJA_EMOJIS['timer']} {time_remaining} ʟᴇғᴛ"
+        if time_remaining != "expired":
+            timer_info = f"\n{NINJA_EMOJIS['timer']} {time_remaining} left"
 
-    return f'"{content}"{burn_info}{timer_info}\n\n{NINJA_EMOJIS["monkey"]} ᴋᴇᴇᴘ ɪᴛ ʙᴇᴛᴡᴇᴇɴ ᴜs ᴍᴏɴᴋᴇʏs!'
+    return f'" {content} "{burn_info}{timer_info}\n\n{NINJA_EMOJIS["ninja"]} Just between us, no one else can read this!'
 
 def create_unauthorized_access_text(lang: str = "en") -> str:
     """Create text for unauthorized access attempt"""
@@ -854,7 +855,7 @@ def create_unauthorized_keyboard() -> InlineKeyboardMarkup:
     buttons = [
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['shuriken']} ᴄʀᴇᴀᴛᴇ sᴇᴄʀᴇᴛ",
+                f"{NINJA_EMOJIS['shuriken']} {safe_mbold('Create a secret')}",
                 switch_inline_query_current_chat=""
             )
         ]
@@ -867,24 +868,24 @@ def format_user_stats(stats: Dict, lang: str = "en") -> str:
     achievements_text = ""
     if stats.get("achievements"):
         achievement_names = {
-            "secret_swinger": f"🥇 sᴇᴄʀᴇᴛ sᴡɪɴɢᴇʀ (50+ sᴇᴄʀᴇᴛs)",
-            "burn_master": f"💀 ʙᴜʀɴ ᴍᴀsᴛᴇʀ (10+ ᴠᴀɴɪsʜɪɴɢ ᴍᴇssᴀɢᴇs)",
-            "time_keeper": f"{NINJA_EMOJIS['timer']} ᴛɪᴍᴇ ᴋᴇᴇᴘᴇʀ (5+ ᴛɪᴍᴇᴅ ᴅʀᴏᴘs)",
-            "social_butterfly": f"{NINJA_EMOJIS['stealth']} sᴏᴄɪᴀʟ ʙᴜᴛᴛᴇʀғʟʏ (20+ ɢʀᴏᴜᴘ sᴇᴄʀᴇᴛs)",
-            "whisper_rookie": f"{NINJA_EMOJIS['shuriken']} ᴡʜɪsᴘᴇʀ ʀᴏᴏᴋɪᴇ (ғɪʀsᴛ sᴇᴄʀᴇᴛ!)",
-            "banana_collector": f"{NINJA_EMOJIS['shuriken']} ʙᴀɴᴀɴᴀ ᴄᴏʟʟᴇᴄᴛᴏʀ (25+ ʀᴇᴄᴇɪᴠᴇᴅ)"
+            "secret_swinger": f"🥇 {safe_mbold('Secret Swinger (50+ secrets)')}",
+            "burn_master": f"💀 {safe_mbold('Burn Master (10+ vanish-after-read)')}",
+            "time_keeper": f"{NINJA_EMOJIS['timer']} {safe_mbold('Time Keeper (5+ timed drops)')}",
+            "social_butterfly": f"{NINJA_EMOJIS['stealth']} {safe_mbold('Social Butterfly (20+ group secrets)')}",
+            "whisper_rookie": f"{NINJA_EMOJIS['shuriken']} {safe_mbold('First secret (rookie!)')}",
+            "banana_collector": f"{NINJA_EMOJIS['shuriken']} {safe_mbold('25+ secrets received')}"
         }
 
         user_achievements = [achievement_names.get(ach, ach) for ach in stats["achievements"]]
-        achievements_text = f"\n🏆 **ᴍᴏɴᴋᴇʏ ᴀᴄʜɪᴇᴠᴇᴍᴇɴᴛs:**\n" + "\n".join(user_achievements)
+        achievements_text = "\n🏆 **" + safe_mbold("Your achievements") + ":\n" + "\n".join(user_achievements)
 
     favorite_targets = stats.get("favorite_targets", {})
     top_targets_text = ""
     if favorite_targets:
         sorted_targets = sorted(favorite_targets.items(), key=lambda x: x[1], reverse=True)[:3]
-        top_targets_text = f"\n🎯 **ғᴀᴠᴏʀɪᴛᴇ ᴍᴏɴᴋᴇʏ ғʀɪᴇɴᴅs:**\n"
+        top_targets_text = f"\n🎯 **{safe_mbold('People you talk to most')}:**\n"
         for i, (target_id, count) in enumerate(sorted_targets, 1):
-            top_targets_text += f"{i}. @user{target_id} ({count} ʙᴀɴᴀɴᴀ ᴇxᴄʜᴀɴɢᴇs)\n"
+            top_targets_text += f"{i}. @user{target_id} ({count} secrets exchanged)\n"
 
     weekly_stats = stats.get("weekly_stats", {})
 
@@ -901,17 +902,17 @@ def create_stats_keyboard(user_id: int) -> InlineKeyboardMarkup:
     buttons = [
         [
             InlineKeyboardButton(
-                f"{NINJA_EMOJIS['ninja']} ғᴜʟʟ sᴛᴀᴛs",
+                f"{NINJA_EMOJIS['ninja']} {safe_mbold('Full stats')}",
                 callback_data=f"whisper_full_stats_{user_id}"
             ),
             InlineKeyboardButton(
-                f"🗑 ᴄʟᴇᴀɴ ᴊᴜɴɢʟᴇ {NINJA_EMOJIS['scroll']}",
+                f"🗑 {safe_mbold('Clean up')} {NINJA_EMOJIS['scroll']}",
                 callback_data="whisper_clean_history"
             )
         ],
         [
             InlineKeyboardButton(
-                f"🏠 ʜᴏᴍᴇ ᴛʀᴇᴇ {NINJA_EMOJIS['shuriken']}",
+                f"🏠 {safe_mbold('Home')} {NINJA_EMOJIS['shuriken']}",
                 callback_data="whisper_dashboard"
             )
         ]
