@@ -1,173 +1,190 @@
-name: 🇺🇸 English
+name: 🇺🇸 𝙴𝚗𝚐𝚕𝚒𝚜𝚑
+general_2: » 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐 𝚠𝚎𝚗𝚝 𝚠𝚛𝚘𝚗𝚐 𝚠𝚒𝚝𝚑 𝚝𝚑𝚊𝚝 𝚛𝚎𝚚𝚞𝚎𝚜𝚝. 𝚃𝚛𝚢 𝚊𝚐𝚊𝚒𝚗.
+general_1: » 𝚁𝚎𝚙𝚕𝚢 𝚝𝚘 𝚊 𝚞𝚜𝚎𝚛, 𝚘𝚛 𝚍𝚛𝚘𝚙 𝚊 𝚞𝚜𝚎𝚛𝚗𝚊𝚖𝚎 / 𝚞𝚜𝚎𝚛 𝙸𝙳.
+general_3: 𝚈𝚘𝚞'𝚛𝚎 𝚊𝚗 𝚊𝚗𝚘𝚗𝚢𝚖𝚘𝚞𝚜 𝚊𝚍𝚖𝚒𝚗 𝚒𝚗 𝚝𝚑𝚒𝚜 𝚌𝚑𝚊𝚝. 𝚂𝚠𝚒𝚝𝚌𝚑 𝚋𝚊𝚌𝚔 𝚝𝚘 𝚊 𝚞𝚜𝚎𝚛 𝚊𝚌𝚌𝚘𝚞𝚗𝚝 𝚝𝚘
+  𝚞𝚜𝚎 𝚖𝚎.
+general_4: '» 𝚈𝚘𝚞 𝚌𝚊𝚗''𝚝 𝚖𝚊𝚗𝚊𝚐𝚎 𝚝𝚑𝚒𝚜 𝚌𝚑𝚊𝚝.
 
-# General Messages
-general_1: "» Reply to a user's message, or give a username/user ID."
-general_3: "You're an anonymous admin in this chat. Switch back to your user account to use me."
-general_4: "» You don't have permission to manage this chat.\n\nReload the admin cache with /reload"
 
-# Chat Control Messages
-chat_control_1: "**Forward control:** forwarding for non-admins is now **{0}**."
-chat_control_2: "**Forward control:** forwarding for everyone is now **{0}**."
-chat_control_3: "**Links control:** links from non-admins are now **{0}**."
-chat_control_4: "**Links control:** links from everyone are now **{0}**."
-chat_control_5: "**Slowmode is on!** Users can send one message every **{0}** seconds."
-chat_control_6: "**Slowmode is off!** Users can send messages normally now."
-chat_control_7: "**That's not a valid action.**\n\n**Pick one of these:**\n• `enable` - let non-admins forward\n• `disable` - block non-admins from forwarding\n• `allow` - let everyone forward\n• `block` - block everyone from forwarding"
-chat_control_8: "**That's not a valid action.**\n\n**Pick one of these:**\n• `enable` - let non-admins share links\n• `disable` - block links from non-admins\n• `allow` - let everyone share links\n• `block` - block links from everyone"
-chat_control_9: "**That's not a valid action.**\n\n**Pick one of these:**\n• `enable [seconds]` - turn on slowmode with that delay\n• `disable` - turn off slowmode"
-chat_control_10: "**How to use:**\n/forward [enable/disable/allow/block]"
-chat_control_11: "**How to use:**\n/links [enable/disable/allow/block]"
-chat_control_12: "**How to use:**\n/slowmode [enable/disable] [seconds]"
-chat_control_13: "**How to use:**\n/slowmode enable [seconds]\n\n**Example:** `/slowmode enable 10` (one message every 10 seconds)"
-chat_control_14: "**That time doesn't work.** Use a number between 0 and 86400 seconds (24 hours)."
-chat_control_15: "**That time doesn't work.** Give me a real number of seconds."
-chat_control_16: "**Forward settings for {0}**\n\n**Non-admin forwarding:** {1}\n**Everyone forwarding:** {2}"
-chat_control_17: "**Link settings for {0}**\n\n**Non-admin links:** {1}\n**Everyone links:** {2}"
-chat_control_18: "**Slowmode for {0}**\n\n**Status:** {1}\n**Delay:** {2} seconds per message"
-chat_control_19: "**Cleanup done!** Removed {0} old slowmode entries."
-chat_control_20: "**Cleanup hiccup:** {0}"
+  𝚁𝚎𝚕𝚘𝚊𝚍 𝚝𝚑𝚎 𝚊𝚍𝚖𝚒𝚗 𝚌𝚊𝚌𝚑𝚎 𝚠𝚒𝚝𝚑 /𝚛𝚎𝚕𝚘𝚊𝚍'
+start_1: '🥷 **𝙷𝚎𝚢 {0}!** 𝚆𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝚝𝚑𝚎 𝚗𝚒𝚗𝚓𝚊 𝚍𝚘𝚓𝚘!
 
-# Start Messages
-start_1: "🥷 **Hey {0}!** Welcome to the ninja dojo!\n\n⏰ **Uptime:** {1}\n\n🤫 I'm **Ninja Secret**, your secret message ninja. Send private messages anywhere, zero drama.\n\n✨ **What I do:**\n🎯 Secret messages to specific people\n💀 Messages that vanish after they're read\n⏰ Self-destructing secrets\n\n⭐ **Ready to send one?**"
-start_2: "🎉 **Hey {0}! I'm Ninja Secret!**\n\n🤫 Your friendly secret message ninja!\n\n✨ **Here's what I can do:**\n🎯 Send secrets to anyone\n💀 Make messages vanish\n⏰ Set timers on secrets\n\nWant to try it? 📜"
-start_3: "🥷 **Welcome to the ninja dojo!**\n\nHey {0}, thanks for adding me to **{1}**.\n\nI'm **{2}**, your whisper ninja! 🤫\n\n💭 **Quick try:**\n`@{2} pizza party! @alice,@bob`\n\n⭐ **Let's go!**"
-start_4: "» {0} is up and running, all good."
-start_5: "» Something went wrong while starting the bot."
 
-# Help Messages
-help_1: "Tap the buttons below for more info. If something's broken, you can ask in our support chat.\n\nAll commands can be used with :"
-help_2: "Message me privately if you need a hand."
+  ⏰ **𝚄𝚙𝚝𝚒𝚖𝚎:** {1}
 
-# Ping Messages
-ping_1: "Pinging...."
-ping_2: "🏓 **Pong!**\n\n<b>Ping:</b> <code>{0}ms</code>\n<b>Bot:</b> {1}\n<b>Uptime:</b> <code>{2}</code>\n<b>RAM:</b> <code>{3}</code>\n<b>CPU:</b> <code>{4}</code>\n<b>Disk:</b> <code>{5}</code>\n<b>PyTGCalls:</b> <code>{6}</code>"
 
-# Stats Messages
-gstats_1: "Pulling global stats, hang tight..."
-gstats_2: "No stats yet — chat with {0} first, then check back."
-gstats_3: "<u>**Global stats for {0}:”**</u>\n\n🙋‍♀️ **Users:** {1}\n👥 **Chats:** {2}\n💬 **Queries:** {3}\n\n🔥 **Most active:** {4}\n**Count:** {5}\n\n💾 **Top user:** {6}"
+  🤫 𝙸''𝚖 **𝙽𝚒𝚗𝚓𝚊 𝚂𝚎𝚌𝚛𝚎𝚝** — 𝚜𝚎𝚗𝚍 𝚙𝚛𝚒𝚟𝚊𝚝𝚎 𝚖𝚎𝚜𝚜𝚊𝚐𝚎𝚜 𝚊𝚗𝚢𝚠𝚑𝚎𝚛𝚎, 𝚣𝚎𝚛𝚘 𝚍𝚛𝚊𝚖𝚊.
 
-# Admin Messages
 
-# Auth Messages
-auth_1: "You can only have 25 people on your group's authorized list (AUL)."
-auth_2: "Added to the group's authorized list."
-auth_3: "Already on the authorized list."
-auth_4: "Removed from this group's authorized list."
-auth_5: "That person isn't on the authorized list."
-auth_6: "Grabbing the authorized list... give me a sec"
-auth_7: "**Authorized list (AUL):**\n\n"
-auth_8: "┗ Added by:-"
+  ✨ **𝚆𝚑𝚊𝚝 𝙸 𝚍𝚘:**
 
-# Language Messages
+  🎯 𝚂𝚎𝚌𝚛𝚎𝚝 𝚖𝚎𝚜𝚜𝚊𝚐𝚎𝚜 𝚝𝚘 𝚜𝚙𝚎𝚌𝚒𝚏𝚒𝚌 𝚙𝚎𝚘𝚙𝚕𝚎
 
-# Button Messages
-BACK_BUTTON: "⬅ Back"
-BACK_PAGE: "◁"
-NEXT_PAGE: "▷"
-CLOSE_BUTTON: "✯ Close ✯"
+  💀 𝙼𝚎𝚜𝚜𝚊𝚐𝚎𝚜 𝚝𝚑𝚊𝚝 𝚟𝚊𝚗𝚒𝚜𝚑 𝚊𝚏𝚝𝚎𝚛 𝚝𝚑𝚎𝚢''𝚛𝚎 𝚛𝚎𝚊𝚍
 
-# Stats Button Messages
-SA_B_1: "📊 All stats"
-SA_B_2: "🤖 Bot stats"
-SA_B_3: "📈 All stats"
+  ⏰ 𝚂𝚎𝚕𝚏-𝚍𝚎𝚜𝚝𝚛𝚞𝚌𝚝𝚒𝚗𝚐 𝚜𝚎𝚌𝚛𝚎𝚝𝚜
 
-# Error Messages
 
-# Ban/Unban Messages
+  ⭐ **𝚁𝚎𝚊𝚍𝚢 𝚝𝚘 𝚜𝚎𝚗𝚍 𝚘𝚗𝚎?**'
+start_2: '🎉 **𝙷𝚎𝚢 {0}! 𝙸''𝚖 𝙽𝚒𝚗𝚓𝚊 𝚂𝚎𝚌𝚛𝚎𝚝!**
 
-# GBan Messages
-gban_1: "» Why would you gban yourself, buddy?"
-gban_2: "» Why should I gban myself?"
-gban_3: "» You can't gban my sudo users."
-gban_4: "» {0} is already gban'd from the bot."
-gban_5: "» Starting a global ban on {0}.\n\n<b>Time it should take:</b> {1}"
-gban_6: "<b><u>New global ban on {0}:</u></b>\n\n<b>Reported by:</b> {1} [<code>{2}</code>]\n<b>User:</b> {3}\n<b>User ID:</b> {4}\n\n<b>Banned by:</b> {5}\n<b>Chats:</b> </code>{6}</code>"
-gban_7: "» {0} isn't gban'd from the bot."
-gban_8: "» Lifting the global ban on {0}.\n\n<b>Should take:</b> {1}"
-gban_9: "» Removed the global ban on {0}.\n\nUnbanned in {1} chats."
-gban_10: "» Nobody's gban'd right now."
-gban_11: "» Getting the gban list..."
-gban_12: "🙂 <b>Gban'd users:</b>\n\n"
 
-# Blacklist Chat Messages
-black_1: "<b>Example:</b>\n\n/blacklistchat [chat ID]"
-black_2: "» That chat is already blacklisted."
-black_3: "» Added to the blacklist."
-black_4: "<b>Example:</b>\n\n/whitelistchat [chat ID]"
-black_5: "» That chat isn't blacklisted."
-black_6: "» Removed from the blacklist."
-black_7: "» Blacklisted chats:\n\n"
-black_8: "» No blacklisted chats on {0}."
-black_9: "» Something went wrong."
+  🤫 𝚈𝚘𝚞𝚛 𝚏𝚛𝚒𝚎𝚗𝚍𝚕𝚢 𝚜𝚎𝚌𝚛𝚎𝚝 𝚖𝚎𝚜𝚜𝚊𝚐𝚎 𝚗𝚒𝚗𝚓𝚊!
 
-# Maintenance Messages
-maint_1: "<b>Example:</b>\n/maintenance [enable | disable]"
-maint_2: "» Turned {0} maintenance mode on."
-maint_3: "» Turned {0} maintenance mode off."
-maint_4: "» Maintenance mode is already on."
-maint_5: "» Maintenance mode is already off."
 
-# Logger Messages
-log_1: "<b>Example:</b>\n/logger [enable | disable]"
-log_2: "Logging's on."
-log_3: "Logging's off."
+  ✨ **𝚆𝚑𝚊𝚝 𝙸 𝚌𝚊𝚗 𝚍𝚘:**
 
-# Block Messages
-block_5: "» No blocked users found."
-block_6: "» Getting the blocked list..."
-block_7: "<b>😫 Blocked users:</b>\n\n"
+  🎯 𝚂𝚎𝚗𝚍 𝚜𝚎𝚌𝚛𝚎𝚝𝚜 𝚝𝚘 𝚊𝚗𝚢𝚘𝚗𝚎
 
-# Server Messages
-server_1: "» Couldn't pull the logs."
-server_8: "{0} is restarting...\n\nYou can start using it again in about 15-20 seconds."
+  💀 𝙼𝚊𝚔𝚎 𝚖𝚎𝚜𝚜𝚊𝚐𝚎𝚜 𝚟𝚊𝚗𝚒𝚜𝚑
 
-# Broadcast Messages
+  ⏰ 𝚂𝚎𝚝 𝚝𝚒𝚖𝚎𝚛𝚜 𝚘𝚗 𝚜𝚎𝚌𝚛𝚎𝚝𝚜
 
-# Additional Broadcast Messages
-broad_1: "» Starting the broadcast..."
-broad_2: "<b>Example:</b>\n\n/broadcast [message or reply to a message]"
-broad_3: "» Broadcast to {0} chats, with {1} pins from the bot."
-broad_4: "» Broadcast to {0} users."
-broad_8: "» Give me some text to broadcast first."
 
-# MongoDB Messages
+  𝚆𝚊𝚗𝚝 𝚝𝚘 𝚝𝚛𝚢? 📜'
+start_3: '🥷 **𝚆𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝚝𝚑𝚎 𝚗𝚒𝚗𝚓𝚊 𝚍𝚘𝚓𝚘!**
 
-# Info Messages
 
-# Start Button Messages
-S_B_1: "🥀 Add me 🥀"
-S_B_3: "➕ Add me to your group ➕"
-S_B_4: "🥀 Help & commands 🥀"
-S_B_9: "🥀 Support 🥀"
+  𝙷𝚎𝚢 {0}, 𝚝𝚑𝚊𝚗𝚔𝚜 𝚏𝚘𝚛 𝚊𝚍𝚍𝚒𝚗𝚐 𝚖𝚎 𝚝𝚘 **{1}**.
 
-# Sudo Messages
-sudo_1: "» {0} is already on the sudo list."
-sudo_2: "» Added {0} to the sudo list."
-sudo_3: "» {0} isn't on the sudo list."
-sudo_4: "» Removed {0} from the sudo list."
-sudo_5: "<u><b>🥀 Owner:</b></u>\n"
-sudo_6: "\n<u><b>✨ Sudo users:</b></u>\n"
-sudo_7: "» No sudo users found."
-sudo_8: "Failed."
 
-# Help Button Messages
-H_B_1: "chat control"
-H_B_2: "auth"
-H_B_3: "broadcast"
-H_B_4: "bl-chat"
-H_B_5: "bl-user"
-H_B_6: "autopromote"
-H_B_7: "g-ban"
-H_B_8: "lang & settings"
-H_B_9: "maintenance"
-H_B_10: "ping"
-H_B_11: "system mgmt"
-H_B_12: "sudo mgmt"
-H_B_13: "bot info"
-H_B_14: "advanced"
-H_B_15: "utility"
-# Whisper Messages
+  𝙸''𝚖 **{2}**, 𝚢𝚘𝚞𝚛 𝚠𝚑𝚒𝚜𝚙𝚎𝚛 𝚗𝚒𝚗𝚓𝚊! 🤫
+
+
+  💭 **𝚀𝚞𝚒𝚌𝚔 𝚝𝚛𝚢:**
+
+  `@{2} 𝚙𝚒𝚣𝚣𝚊 𝚙𝚊𝚛𝚝𝚢! @𝚊𝚕𝚒𝚌𝚎,@𝚋𝚘𝚋`
+
+
+  ⭐ **𝙻𝚎𝚝''𝚜 𝚐𝚘!**'
+start_4: » {0} 𝚒𝚜 𝚞𝚙 𝚊𝚗𝚍 𝚛𝚞𝚗𝚗𝚒𝚗𝚐, 𝚊𝚕𝚕 𝚐𝚘𝚘𝚍.
+start_5: » 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐 𝚠𝚎𝚗𝚝 𝚠𝚛𝚘𝚗𝚐 𝚠𝚑𝚒𝚕𝚎 𝚜𝚝𝚊𝚛𝚝𝚒𝚗𝚐 𝚝𝚑𝚎 𝚋𝚘𝚝.
+help_1: '𝚃𝚊𝚙 𝚝𝚑𝚎 𝚋𝚞𝚝𝚝𝚘𝚗𝚜 𝚋𝚎𝚕𝚘𝚠 𝚏𝚘𝚛 𝚖𝚘𝚛𝚎 𝚒𝚗𝚏𝚘. 𝙸𝚏 𝚜𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐''𝚜 𝚋𝚛𝚘𝚔𝚎𝚗, 𝚊𝚜𝚔 𝚒𝚗 𝚘𝚞𝚛 𝚜𝚞𝚙𝚙𝚘𝚛𝚝
+  𝚌𝚑𝚊𝚝.
+
+
+  𝙰𝚕𝚕 𝚌𝚘𝚖𝚖𝚊𝚗𝚍𝚜 𝚌𝚊𝚗 𝚋𝚎 𝚞𝚜𝚎𝚍 𝚠𝚒𝚝𝚑 :'
+help_2: 𝙼𝚎𝚜𝚜𝚊𝚐𝚎 𝚖𝚎 𝚙𝚛𝚒𝚟𝚊𝚝𝚎𝚕𝚢 𝚒𝚏 𝚢𝚘𝚞 𝚗𝚎𝚎𝚍 𝚊 𝚑𝚊𝚗𝚍.
+ping_1: 𝙿𝚒𝚗𝚐𝚒𝚗𝚐...
+ping_2: '🏓 **𝙿𝚘𝚗𝚐!**
+
+
+  <𝚋>𝙿𝚒𝚗𝚐:</𝚋> <𝚌𝚘𝚍𝚎>{0}𝚖𝚜</𝚌𝚘𝚍𝚎>
+
+  <𝚋>𝙱𝚘𝚝:</𝚋> {1}
+
+  <𝚋>𝚄𝚙𝚝𝚒𝚖𝚎:</𝚋> <𝚌𝚘𝚍𝚎>{2}</𝚌𝚘𝚍𝚎>
+
+  <𝚋>𝚁𝙰𝙼:</𝚋> <𝚌𝚘𝚍𝚎>{3}</𝚌𝚘𝚍𝚎>
+
+  <𝚋>𝙲𝙿𝚄:</𝚋> <𝚌𝚘𝚍𝚎>{4}</𝚌𝚘𝚍𝚎>
+
+  <𝚋>𝙳𝚒𝚜𝚔:</𝚋> <𝚌𝚘𝚍𝚎>{5}</𝚌𝚘𝚍𝚎>
+
+  <𝚋>𝙿𝚢𝚃𝙶𝙲𝚊𝚕𝚕𝚜:</𝚋> <𝚌𝚘𝚍𝚎>{6}</𝚌𝚘𝚍𝚎>'
+gstats_1: 𝙿𝚞𝚕𝚕𝚒𝚗𝚐 𝚐𝚕𝚘𝚋𝚊𝚕 𝚜𝚝𝚊𝚝𝚜, 𝚑𝚊𝚗𝚐 𝚝𝚒𝚐𝚑𝚝...
+gstats_2: 𝙽𝚘 𝚜𝚝𝚊𝚝𝚜 𝚢𝚎𝚝 — 𝚌𝚑𝚊𝚝 𝚠𝚒𝚝𝚑 {0} 𝚏𝚒𝚛𝚜𝚝, 𝚝𝚑𝚎𝚗 𝚌𝚑𝚎𝚌𝚔 𝚋𝚊𝚌𝚔.
+gstats_3: '<𝚞>**𝙶𝚕𝚘𝚋𝚊𝚕 𝚜𝚝𝚊𝚝𝚜 𝚏𝚘𝚛 {0}:”**</𝚞>
+
+
+  🙋‍♀️ **𝚄𝚜𝚎𝚛𝚜:** {1}
+
+  👥 **𝙲𝚑𝚊𝚝𝚜:** {2}
+
+  💬 **𝚀𝚞𝚎𝚛𝚒𝚎𝚜:** {3}
+
+
+  🔥 **𝙼𝚘𝚜𝚝 𝚊𝚌𝚝𝚒𝚟𝚎:** {4}
+
+  **𝙲𝚘𝚞𝚗𝚝:** {5}
+
+
+  💾 **𝚃𝚘𝚙 𝚞𝚜𝚎𝚛:** {6}'
+BACK_BUTTON: ⬅ 𝙱𝚊𝚌𝚔
+CLOSE_BUTTON: ✯ 𝙲𝚕𝚘𝚜𝚎 ✯
+SA_B_1: 📊 𝙰𝚕𝚕 𝚜𝚝𝚊𝚝𝚜
+SA_B_2: 🤖 𝙱𝚘𝚝 𝚜𝚝𝚊𝚝𝚜
+SA_B_3: 📈 𝙰𝚕𝚕 𝚜𝚝𝚊𝚝𝚜
+block_5: » 𝙽𝚘 𝚋𝚕𝚘𝚌𝚔𝚎𝚍 𝚞𝚜𝚎𝚛𝚜 𝚏𝚘𝚞𝚗𝚍.
+block_6: » 𝙶𝚎𝚝𝚝𝚒𝚗𝚐 𝚝𝚑𝚎 𝚋𝚕𝚘𝚌𝚔𝚎𝚍 𝚕𝚒𝚜𝚝...
+block_7: '<𝚋>😫 𝙱𝚕𝚘𝚌𝚔𝚎𝚍 𝚞𝚜𝚎𝚛𝚜:</𝚋>
+
+
+  '
+broad_1: » 𝚂𝚝𝚊𝚛𝚝𝚒𝚗𝚐 𝚝𝚑𝚎 𝚋𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝...
+broad_2: '<𝚋>𝙴𝚡𝚊𝚖𝚙𝚕𝚎:</𝚋>
+
+
+  /𝚋𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝 [𝚖𝚎𝚜𝚜𝚊𝚐𝚎 𝚘𝚛 𝚛𝚎𝚙𝚕𝚢 𝚝𝚘 𝚊 𝚖𝚎𝚜𝚜𝚊𝚐𝚎]'
+broad_3: » 𝙱𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝 𝚝𝚘 {0} 𝚌𝚑𝚊𝚝𝚜, 𝚠𝚒𝚝𝚑 {1} 𝚙𝚒𝚗𝚜 𝚏𝚛𝚘𝚖 𝚝𝚑𝚎 𝚋𝚘𝚝.
+broad_4: » 𝙱𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝 𝚝𝚘 {0} 𝚞𝚜𝚎𝚛𝚜.
+broad_8: » 𝙶𝚒𝚟𝚎 𝚖𝚎 𝚜𝚘𝚖𝚎 𝚝𝚎𝚡𝚝 𝚝𝚘 𝚋𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝 𝚏𝚒𝚛𝚜𝚝.
+log_1: '<𝚋>𝙴𝚡𝚊𝚖𝚙𝚕𝚎:</𝚋>
+
+  /𝚕𝚘𝚐𝚐𝚎𝚛 [𝚎𝚗𝚊𝚋𝚕𝚎 | 𝚍𝚒𝚜𝚊𝚋𝚕𝚎]'
+log_2: 𝙻𝚘𝚐𝚐𝚒𝚗𝚐'𝚜 𝚘𝚗.
+log_3: 𝙻𝚘𝚐𝚐𝚒𝚗𝚐'𝚜 𝚘𝚏𝚏.
+maint_1: '<𝚋>𝙴𝚡𝚊𝚖𝚙𝚕𝚎:</𝚋>
+
+  /𝚖𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎 [𝚎𝚗𝚊𝚋𝚕𝚎 | 𝚍𝚒𝚜𝚊𝚋𝚕𝚎]'
+maint_2: » 𝚃𝚞𝚛𝚗𝚎𝚍 {0} 𝚖𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎 𝚖𝚘𝚍𝚎 𝚘𝚗.
+maint_3: » 𝚃𝚞𝚛𝚗𝚎𝚍 {0} 𝚖𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎 𝚖𝚘𝚍𝚎 𝚘𝚏𝚏.
+maint_4: » 𝙼𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎 𝚖𝚘𝚍𝚎 𝚒𝚜 𝚊𝚕𝚛𝚎𝚊𝚍𝚢 𝚘𝚗.
+maint_5: » 𝙼𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎 𝚖𝚘𝚍𝚎 𝚒𝚜 𝚊𝚕𝚛𝚎𝚊𝚍𝚢 𝚘𝚏𝚏.
+black_1: '<𝚋>𝙴𝚡𝚊𝚖𝚙𝚕𝚎:</𝚋>
+
+
+  /𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝𝚌𝚑𝚊𝚝 [𝚌𝚑𝚊𝚝 𝙸𝙳]'
+black_2: » 𝚃𝚑𝚊𝚝 𝚌𝚑𝚊𝚝 𝚒𝚜 𝚊𝚕𝚛𝚎𝚊𝚍𝚢 𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝𝚎𝚍.
+black_3: » 𝙰𝚍𝚍𝚎𝚍 𝚝𝚘 𝚝𝚑𝚎 𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝.
+black_4: '<𝚋>𝙴𝚡𝚊𝚖𝚙𝚕𝚎:</𝚋>
+
+
+  /𝚠𝚑𝚒𝚝𝚎𝚕𝚒𝚜𝚝𝚌𝚑𝚊𝚝 [𝚌𝚑𝚊𝚝 𝙸𝙳]'
+black_5: » 𝚃𝚑𝚊𝚝 𝚌𝚑𝚊𝚝 𝚒𝚜𝚗'𝚝 𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝𝚎𝚍.
+black_6: » 𝚁𝚎𝚖𝚘𝚟𝚎𝚍 𝚏𝚛𝚘𝚖 𝚝𝚑𝚎 𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝.
+black_7: '» 𝙱𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝𝚎𝚍 𝚌𝚑𝚊𝚝𝚜:
+
+
+  '
+black_8: » 𝙽𝚘 𝚋𝚕𝚊𝚌𝚔𝚕𝚒𝚜𝚝𝚎𝚍 𝚌𝚑𝚊𝚝𝚜 𝚘𝚗 {0}.
+black_9: » 𝚂𝚘𝚖𝚎𝚝𝚑𝚒𝚗𝚐 𝚠𝚎𝚗𝚝 𝚠𝚛𝚘𝚗𝚐.
+server_1: » 𝙲𝚘𝚞𝚕𝚍𝚗'𝚝 𝚙𝚞𝚕𝚕 𝚝𝚑𝚎 𝚕𝚘𝚐𝚜.
+server_8: '{0} 𝚒𝚜 𝚛𝚎𝚜𝚝𝚊𝚛𝚝𝚒𝚗𝚐...
+
+
+  𝚈𝚘𝚞 𝚌𝚊𝚗 𝚜𝚝𝚊𝚛𝚝 𝚞𝚜𝚒𝚗𝚐 𝚒𝚝 𝚊𝚐𝚊𝚒𝚗 𝚒𝚗 𝚊𝚋𝚘𝚞𝚝 𝟏𝟓-𝟐𝟎 𝚜𝚎𝚌𝚘𝚗𝚍𝚜.'
+S_B_1: 🥀 𝙰𝚍𝚍 𝚖𝚎 🥀
+S_B_3: ➕ 𝙰𝚍𝚍 𝚖𝚎 𝚝𝚘 𝚢𝚘𝚞𝚛 𝚐𝚛𝚘𝚞𝚙 ➕
+S_B_4: 🥀 𝙷𝚎𝚕𝚙 & 𝚌𝚘𝚖𝚖𝚊𝚗𝚍𝚜 🥀
+S_B_9: 🥀 𝚂𝚞𝚙𝚙𝚘𝚛𝚝 🥀
+sudo_1: » {0} 𝚒𝚜 𝚊𝚕𝚛𝚎𝚊𝚍𝚢 𝚘𝚗 𝚝𝚑𝚎 𝚜𝚞𝚍𝚘 𝚕𝚒𝚜𝚝.
+sudo_2: » 𝙰𝚍𝚍𝚎𝚍 {0} 𝚝𝚘 𝚝𝚑𝚎 𝚜𝚞𝚍𝚘 𝚕𝚒𝚜𝚝.
+sudo_3: » {0} 𝚒𝚜𝚗'𝚝 𝚘𝚗 𝚝𝚑𝚎 𝚜𝚞𝚍𝚘 𝚕𝚒𝚜𝚝.
+sudo_4: » 𝚁𝚎𝚖𝚘𝚟𝚎𝚍 {0} 𝚏𝚛𝚘𝚖 𝚝𝚑𝚎 𝚜𝚞𝚍𝚘 𝚕𝚒𝚜𝚝.
+sudo_5: '<𝚞><𝚋>🥀 𝙾𝚠𝚗𝚎𝚛:</𝚋></𝚞>
+
+  '
+sudo_6: '
+
+  <𝚞><𝚋>✨ 𝚂𝚞𝚍𝚘 𝚞𝚜𝚎𝚛𝚜:</𝚋></𝚞>
+
+  '
+sudo_7: » 𝙽𝚘 𝚜𝚞𝚍𝚘 𝚞𝚜𝚎𝚛𝚜 𝚏𝚘𝚞𝚗𝚍.
+sudo_8: 𝙵𝚊𝚒𝚕𝚎𝚍.
+H_B_3: 𝚋𝚛𝚘𝚊𝚍𝚌𝚊𝚜𝚝
+H_B_4: 𝚋𝚕-𝚌𝚑𝚊𝚝
+H_B_5: 𝚋𝚕-𝚞𝚜𝚎𝚛
+H_B_8: 𝚕𝚊𝚗𝚐 & 𝚜𝚎𝚝𝚝𝚒𝚗𝚐𝚜
+H_B_9: 𝚖𝚊𝚒𝚗𝚝𝚎𝚗𝚊𝚗𝚌𝚎
+H_B_10: 𝚙𝚒𝚗𝚐
+H_B_11: 𝚜𝚢𝚜𝚝𝚎𝚖 𝚖𝚐𝚖𝚝
+H_B_12: 𝚜𝚞𝚍𝚘 𝚖𝚐𝚖𝚝
+H_B_13: 𝚋𝚘𝚝 𝚒𝚗𝚏𝚘
+H_B_14: 𝚊𝚍𝚟𝚊𝚗𝚌𝚎𝚍
+H_B_15: 𝚞𝚝𝚒𝚕𝚒𝚝𝚢
+
+# Whisper Messages (kept verbatim)
 whisper_1: "🥷 ᴛʏᴘᴇ ʏᴏᴜʀ sᴇᴄʀᴇᴛ + ᴡʜᴏ ɢᴇᴛs ɪᴛ 🥷\n📝 `@ninjasecretbot sʜᴜʀɪᴋᴇɴ ᴘᴀʀᴛʏ! @bestie`"
 whisper_2: "🤫 **sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ** ⭐\n💌 **ғᴏʀ:** {0}\n⏰ **ᴇxᴘɪʀᴇs:** {1}\n💀 **ʙᴜʀɴs ᴡʜᴇɴ ʀᴇᴀᴅ!🔒**"
 whisper_3: "⭐ {0}"
@@ -175,36 +192,32 @@ whisper_4: "🙈 ɴᴏᴛ ғᴏʀ ʏᴏᴜ!\n\n🥷 ᴛʜɪs sᴇᴄʀᴇᴛ ɪs
 whisper_5: "⭐ **ʏᴏᴜʀ sᴛᴀᴛɪsᴛɪᴄs**\n\n🥷 **ᴛʜɪs ᴡᴇᴇᴋ:**\n• {0} sᴇᴄʀᴇᴛs sᴇɴᴛ 🎯\n• {1} sᴇᴄʀᴇᴛs ʀᴇᴄᴇɪᴠᴇᴅ 📥\n• {2} ᴅᴇsᴛʀᴏʏᴇᴅ ᴍᴇssᴀɢᴇs 💀\n• {3} ᴛɪᴍᴇᴅ sᴇᴄʀᴇᴛs ⏰"
 whisper_6: "🙈 **sᴇᴄʀᴇᴛ ᴍᴇssᴀɢᴇ!** 🤫\n🎯 **ғᴏʀ:** {0} ({1} ᴘᴇᴏᴘʟᴇ)\n💀 **ᴅᴇsᴛʀᴏʏs ᴀғᴛᴇʀ ᴀʟʟ ʀᴇᴀᴅ**\n⏰ **ᴇxᴘɪʀᴇs:** {2}"
 whisper_7: "🎯 **ɴɪɴᴊᴀ sᴇᴇ, ɴɪɴᴊᴀ ᴅᴏ!**\n🥷 ᴛʏᴘᴇ ʏᴏᴜʀ sᴇᴄʀᴇᴛ + ᴡʜᴏ ɢᴇᴛs ɪᴛ\n\n💡 **ᴇxᴀᴍᴘʟᴇs:**\n• `@ninjasecretbot sᴇᴄʀᴇᴛ @alice`\n• `@ninjasecretbot ɴᴇᴡs @bob,@charlie`\n• `@ninjasecretbot ᴘɪᴢᴢᴀ! @all`\n• `@ninjasecretbot ᴄᴏɴғɪᴅᴇɴᴛɪᴀʟ @boss !reveal`\n• `@ninjasecretbot ᴍᴇᴇᴛ ᴀᴛ 5ᴘᴍ @friend !t:3600`\n\n✨ **ʀᴇᴀᴅʏ ᴛᴏ ᴘʟᴀɴᴛ?** 📜"
-
-# Additional whisper delivery templates
-whisper_delivery_base: "🤫 **sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ ᴅᴇʟɪᴠᴇʀʏ** 🥷"
-whisper_delivery_vip: "👑 **ᴠɪᴘ sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ ᴅᴇʟɪᴠᴇʀʏ** ⭐"
-whisper_delivery_cute: "💕 **ᴄᴜᴛᴇ sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ ᴅʀᴏᴘ** 🥷"
-whisper_delivery_reveal: "👀 **ʀᴇᴠᴇᴀʟ sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ** 🤫"
-whisper_delivery_delete: "🗑️ **sᴇʟғ-ᴅᴇsᴛʀᴜᴄᴛ sʜᴜʀɪᴋᴇɴ** 💥"
-whisper_delivery_burn: "💀 **ʙᴜʀɴ ᴀғᴛᴇʀ ʀᴇᴀᴅɪɴɢ sʜᴜʀɪᴋᴇɴ** 🔥"
-whisper_delivery_timer: "⏰ **ᴛɪᴍᴇᴅ sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ** 🥷"
-whisper_for_target: "💌 **ғᴏʀ:** {0}"
-whisper_for_everyone: "💌 **ғᴏʀ:** ᴇᴠᴇʀʏᴏɴᴇ!"
+whisper_delivery_base: "🤫 𝚂𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞!"
+whisper_delivery_vip: "👑 𝚅𝙸𝙿 𝚜𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞!"
+whisper_delivery_cute: "💕 𝙰 𝚌𝚞𝚝𝚎 𝚜𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞!"
+whisper_delivery_reveal: "👀 𝚂𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞 — 𝙸'𝚕𝚕 𝚜𝚑𝚘𝚠 𝚠𝚑𝚘 𝚛𝚎𝚊𝚍 𝚒𝚝"
+whisper_delivery_delete: "🗑️ 𝚂𝚎𝚕𝚏-𝚍𝚎𝚜𝚝𝚛𝚞𝚌𝚝𝚒𝚗𝚐 𝚜𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞!"
+whisper_delivery_burn: "💀 𝚂𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞 — 𝚋𝚞𝚛𝚗𝚜 𝚊𝚏𝚝𝚎𝚛 𝚛𝚎𝚊𝚍𝚒𝚗𝚐"
+whisper_delivery_timer: "⏰ 𝚃𝚒𝚖𝚎𝚍 𝚜𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 𝚢𝚘𝚞!"
+whisper_for_target: "💌 𝙵𝚘𝚛: {0}"
+whisper_for_everyone: "💌 𝙵𝚘𝚛: 𝚎𝚟𝚎𝚛𝚢𝚘𝚗𝚎!"
 whisper_expires: "⏰ **ᴇxᴘɪʀᴇs:** {0}"
 whisper_time_left: "⏰ **ᴛɪᴍᴇ ʟᴇғᴛ:** {0}"
 whisper_burns_all: "💀 **ʙᴜʀɴs ᴡʜᴇɴ ᴀʟʟ ʀᴇᴀᴅ!**"
 whisper_burns_count: "💀 **sᴇʟғ-ᴅᴇsᴛʀᴜᴄᴛs ᴡʜᴇɴ ᴀʟʟ {0} ʀᴇᴀᴅ**"
 whisper_encrypted: ""
-whisper_inline_title: "{0} sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ ᴅʀᴏᴘ!"
-whisper_inline_desc_for: "ғᴏʀ: {0}"
-whisper_inline_desc_everyone: "ғᴏʀ: ᴇᴠᴇʀʏᴏɴᴇ"
+whisper_inline_title: "{0} 𝚜𝚎𝚌𝚛𝚎𝚝 𝚍𝚛𝚘𝚙!"
+whisper_inline_desc_for: "𝚏𝚘𝚛: {0}"
+whisper_inline_desc_everyone: "𝚏𝚘𝚛: 𝚎𝚟𝚎𝚛𝚢𝚘𝚗𝚎"
 whisper_inline_desc_burns: "ʙᴜʀɴs ᴀғᴛᴇʀ ᴀʟʟ ʀᴇᴀᴅ"
 whisper_inline_desc_reveals: "sʜᴏᴡs ᴡʜᴏ ʀᴇᴀᴅ ɪᴛ"
 whisper_inline_desc_expires: "ᴇxᴘɪʀᴇs: {0}"
-whisper_inline_desc_style: "sᴛʏʟᴇ: {0} ᴡʜɪsᴘᴇʀ"
-whisper_simple_title: "🤫 sᴇᴄʀᴇᴛ ғᴏʀ {0}"
-whisper_simple_desc: "ᴏɴʟʏ sᴇɴᴅᴇʀ & ᴛᴀʀɢᴇᴛ ᴄᴀɴ ᴠɪᴇᴡ"
-whisper_simple_message: "🤫 **sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ** 🥷\n💌 **ғᴏʀ:** {0}"
+whisper_inline_desc_style: "𝚜𝚝𝚢𝚕𝚎: {0}"
+whisper_simple_title: "🤫 𝚂𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 {0}"
+whisper_simple_desc: "𝚘𝚗𝚕𝚢 𝚝𝚑𝚎 𝚜𝚎𝚗𝚍𝚎𝚛 & 𝚝𝚊𝚛𝚐𝚎𝚝 𝚌𝚊𝚗 𝚟𝚒𝚎𝚠"
+whisper_simple_message: "🤫 𝚂𝚎𝚌𝚛𝚎𝚝 𝚏𝚘𝚛 {0}"
 whisper_empty_title: "{0} ɴɪɴᴊᴀ sᴇᴇ, ɴɪɴᴊᴀ ᴅᴏ!"
 whisper_empty_desc: "{0} ᴛʏᴘᴇ ʏᴏᴜʀ sᴇᴄʀᴇᴛ + ᴡʜᴏ ɢᴇᴛs ɪᴛ\n📝 `@ninjasecretbot sʜᴜʀɪᴋᴇɴ ᴘᴀʀᴛʏ! @bestie`"
-
-# Callback Messages (THESE ARE SHOWN IN DIALOGS - NO MARKDOWN)
 whisper_expired_burned: "🙈 ᴛʜɪs sᴇᴄʀᴇᴛ ɪs ɴᴏ ʟᴏɴɢᴇʀ ᴀᴠᴀɪʟᴀʙʟᴇ!"
 whisper_timer_expired: "⏰ ᴛɪᴍᴇ ɪs ᴜᴘ! ᴛʜɪs sᴇᴄʀᴇᴛ ʜᴀs ᴇxᴘɪʀᴇᴅ!"
 whisper_burned_after_read: "🔥 ᴛʜɪs sᴇᴄʀᴇᴛ ᴡᴀs ᴅᴇsᴛʀᴏʏᴇᴅ ᴀғᴛᴇʀ ʀᴇᴀᴅɪɴɢ!"
@@ -216,7 +229,6 @@ whisper_error_tutorial: "🙈 ᴄᴀɴɴᴏᴛ ʟᴏᴀᴅ ᴛᴜᴛᴏʀɪᴀʟ
 whisper_error_styles: "🙈 ᴄᴀɴɴᴏᴛ ʟᴏᴀᴅ sᴛʏʟᴇs!"
 whisper_error_help: "🙈 ᴄᴀɴɴᴏᴛ ʟᴏᴀᴅ ʜᴇʟᴘ!"
 whisper_error_settings: "🙈 ᴄᴀɴɴᴏᴛ ʟᴏᴀᴅ sᴇᴛᴛɪɴɢs!"
-
 whisper_target_info: "👀 sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ ᴛᴀʀɢᴇᴛ ɪɴғᴏ"
 whisper_for_everyone_dojo: "🥷 ғᴏʀ: ᴇᴠᴇʀʏᴏɴᴇ ɪɴ ᴛʜɪs ɢʀᴏᴜᴘ!"
 whisper_targets_label: "🎯 ᴛᴀʀɢᴇᴛs: {0}"
@@ -224,14 +236,12 @@ whisper_read_status: "📖 ʀᴇᴀᴅ sᴛᴀᴛᴜs: {0}/{1} ᴘᴇᴏᴘʟᴇ
 whisper_burns_all_read: "💀 ᴡɪʟʟ ᴅᴇsᴛʀᴏʏ ᴡʜᴇɴ ᴀʟʟ ʜᴀᴠᴇ ʀᴇᴀᴅ!"
 whisper_expires_in: "⏰ ᴇxᴘɪʀᴇs ɪɴ: {0}"
 whisper_ninja_secured: "🔒 sᴇᴄᴜʀᴇ!"
-
 whisper_detailed_analytics: "📊 **ᴅᴇᴛᴀɪʟᴇᴅ ᴀɴᴀʟʏᴛɪᴄs:**"
 whisper_total_sent: "• ᴛᴏᴛᴀʟ sᴇᴄʀᴇᴛs sᴇɴᴛ: {0}"
 whisper_total_received: "• ᴛᴏᴛᴀʟ sᴇᴄʀᴇᴛs ʀᴇᴄᴇɪᴠᴇᴅ: {0}"
 whisper_burn_used: "• ʙᴜʀɴ-ᴀғᴛᴇʀ-ʀᴇᴀᴅɪɴɢ ᴜsᴇᴅ: {0}"
 whisper_timed_sent: "• ᴛɪᴍᴇᴅ sᴇᴄʀᴇᴛs sᴇɴᴛ: {0}"
 whisper_ninjas_reached: "• ᴛᴏᴛᴀʟ ɴɪɴᴊᴀs ʀᴇᴀᴄʜᴇᴅ: {0}"
-
 whisper_tutorial_title: "🥷 ɴɪɴᴊᴀ sᴇᴄʀᴇᴛʙᴏᴛ ᴛᴜᴛᴏʀɪᴀʟ"
 whisper_tutorial_how: "🎯 ʜᴏᴡ ᴛᴏ sᴇɴᴅ sᴇᴄʀᴇᴛs:\nᴛʏᴘᴇ `@ninjasecretbot` ɪɴ ᴀɴʏ ᴄʜᴀᴛ, ᴛʜᴇɴ:"
 whisper_tutorial_format: "📝 ʙᴀsɪᴄ ғᴏʀᴍᴀᴛ:\n`@ninjasecretbot [ʏᴏᴜʀ ᴍᴇssᴀɢᴇ] [ᴛᴀʀɢᴇᴛs]`"
@@ -240,7 +250,6 @@ whisper_tutorial_features: "🔥 sᴘᴇᴄɪᴀʟ ғᴇᴀᴛᴜʀᴇs:\n• `!
 whisper_tutorial_dual: "📢💭 ᴅᴜᴀʟ ᴍᴇssᴀɢᴇs (ɴᴇᴡ!):\n✨ sɪᴍᴘʟᴇ: `ᴘᴜʙʟɪᴄ | ᴘʀɪᴠᴀᴛᴇ @ᴛᴀʀɢᴇᴛs`\n• `@ninjasecretbot ʜɪ ᴀʟʟ! | sᴇᴄʀᴇᴛ @user1,@user2`\n• `@ninjasecretbot ᴘᴜʙʟɪᴄ | ᴘʀɪᴠᴀᴛᴇ @team !vip`\n✨ ᴀᴅᴠᴀɴᴄᴇᴅ: `ᴍsɢ @ɢʀᴏᴜᴘ1 | ᴍsɢ @ɢʀᴏᴜᴘ2`\n• `@ninjasecretbot ғᴏʀ ᴀʟɪᴄᴇ @alice | ғᴏʀ ʙᴏʙ @bob`\n• `@ninjasecretbot ʜɪ @user1 | ʜɪ @user2,12345678`"
 whisper_tutorial_advanced: "🎯 ᴀᴅᴠᴀɴᴄᴇᴅ ᴇxᴀᴍᴘʟᴇs:\n• `@ninjasecretbot ᴄᴏɴғɪᴅᴇɴᴛɪᴀʟ ɪɴғᴏ @boss !reveal`\n• `@ninjasecretbot ᴘᴀʀᴛʏ ᴀᴛ 8ᴘᴍ @friends !t:7200`\n• `@ninjasecretbot sᴘᴇᴄɪᴀʟ ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ @all !v`\n• `@ninjasecretbot ʜɪ ᴀʟʟ | ᴘʀɪᴠᴀᴛᴇ ɴᴏᴛᴇ @user !c`\n• `@ninjasecretbot sᴇᴄʀᴇᴛ ɪɴғᴏ @boss !r !v`"
 whisper_tutorial_ready: "⭐ ʀᴇᴀᴅʏ ᴛᴏ sᴛʀɪᴋᴇ ɪɴᴛᴏ ᴀᴄᴛɪᴏɴ?"
-
 whisper_styles_title: "🌙 ғᴜɴ ᴡʜɪsᴘᴇʀ sᴛʏʟᴇs"
 whisper_styles_themes: "🎨 ᴀᴠᴀɪʟᴀʙʟᴇ ᴛʜᴇᴍᴇs:"
 whisper_styles_classic: "🤫💭 ᴄʟᴀssɪᴄ ᴡʜɪsᴘᴇʀ (ᴅᴇғᴀᴜʟᴛ)\nsᴛᴀɴᴅᴀʀᴅ ɴɪɴᴊᴀ sᴇᴄʀᴇᴛ ᴅᴇʟɪᴠᴇʀʏ"
@@ -252,7 +261,6 @@ whisper_styles_delete: "🔥💨 ᴅᴇʟᴇᴛᴇ ᴍᴏᴅᴇ (`!delete`, `!d`
 whisper_styles_timed: "⏰🥷 ᴛɪᴍᴇᴅ sᴇᴄʀᴇᴛs (`!timer:N`, `!t:N`)\nᴀᴜᴛᴏ-ᴇxᴘɪʀᴇs ᴀғᴛᴇʀ sᴘᴇᴄɪғɪᴇᴅ ᴛɪᴍᴇ\nᴇxᴀᴍᴘʟᴇs: `!t:3600` (1 ʜᴏᴜʀ)"
 whisper_styles_mix: "🌙 ᴍɪx & ᴍᴀᴛᴄʜ:\nʏᴏᴜ ᴄᴀɴ ᴄᴏᴍʙɪɴᴇ ᴍᴏᴅɪғɪᴇʀs!\n`@ninjasecretbot sᴇᴄʀᴇᴛ @user !v !t:1800`"
 whisper_styles_creative: "⭐ ɢᴇᴛ ᴄʀᴇᴀᴛɪᴠᴇ ᴡɪᴛʜ ʏᴏᴜʀ sᴇᴄʀᴇᴛs!"
-
 whisper_help_title: "📜 ɴɪɴᴊᴀ sᴇᴄʀᴇᴛ ʜᴇʟᴘ ᴛʀᴇᴇ"
 whisper_help_need: "🆘 ɴᴇᴇᴅ ʜᴇʟᴘ?"
 whisper_help_commands: "🎯 ǫᴜɪᴄᴋ ᴄᴏᴍᴍᴀɴᴅs:\n• `/start` - ᴍᴀɪɴ ᴅᴀsʜʙᴏᴀʀᴅ\n• ᴛʏᴘᴇ `@ninjasecretbot` - ᴄʀᴇᴀᴛᴇ sᴇᴄʀᴇᴛs"
@@ -261,36 +269,27 @@ whisper_help_features: "🌙 ғᴇᴀᴛᴜʀᴇs:\n• ✅ sɪɴɢʟᴇ & ᴍ�
 whisper_help_troubleshoot: "🔧 ᴛʀᴏᴜʙʟᴇsʜᴏᴏᴛɪɴɢ:\n• ᴍᴀᴋᴇ sᴜʀᴇ ᴜsᴇʀɴᴀᴍᴇs ᴇxɪsᴛ\n• ᴜsᴇ ᴄᴏᴍᴍᴀs ғᴏʀ ᴍᴜʟᴛɪᴘʟᴇ ᴛᴀʀɢᴇᴛs: `@user1,@user2`\n• ᴛɪᴍᴇʀs ᴜsᴇ sᴇᴄᴏɴᴅs: `!t:3600` = 1 ʜᴏᴜʀ\n• ᴄʜᴇᴄᴋ sᴘᴇʟʟɪɴɢ ᴏғ ᴍᴏᴅɪғɪᴇʀs"
 whisper_help_support: "💬 sᴜᴘᴘᴏʀᴛ:\nᴄᴏɴᴛᴀᴄᴛ ᴛʜᴇ ʙᴏᴛ ᴏᴡɴᴇʀ ɪғ ʏᴏᴜ ɴᴇᴇᴅ ᴀᴅᴅɪᴛɪᴏɴᴀʟ ʜᴇʟᴘ!"
 whisper_help_happy: "⭐ ʜᴀᴘᴘʏ sᴇᴄʀᴇᴛ sᴛʀɪᴋᴇɪɴɢ!"
-
 whisper_settings_title: "📜 ᴍʏ ᴅᴏᴊᴏ sᴇᴛᴛɪɴɢs"
 whisper_settings_current: "⚙️ ᴄᴜʀʀᴇɴᴛ sᴇᴛᴛɪɴɢs:\n• ʟᴀɴɢᴜᴀɢᴇ: ᴇɴɢʟɪsʜ 🇺🇸\n• ɴᴏᴛɪғɪᴄᴀᴛɪᴏɴs: ᴇɴᴀʙʟᴇᴅ 🔔\n• ᴀᴄʜɪᴇᴠᴇᴍᴇɴᴛ ᴀʟᴇʀᴛs: ᴇɴᴀʙʟᴇᴅ 🏆\n• sᴛᴀᴛɪsᴛɪᴄs ᴛʀᴀᴄᴋɪɴɢ: ᴇɴᴀʙʟᴇᴅ 📊"
 whisper_settings_coming: "🔮 ᴄᴏᴍɪɴɢ sᴏᴏɴ:\n• ᴄᴜsᴛᴏᴍ ᴛʜᴇᴍᴇs\n• ɴᴏᴛɪғɪᴄᴀᴛɪᴏɴ ᴘʀᴇғᴇʀᴇɴᴄᴇs\n• ᴘʀɪᴠᴀᴄʏ sᴇᴛᴛɪɴɢs\n• ᴇxᴘᴏʀᴛ sᴛᴀᴛɪsᴛɪᴄs"
 whisper_settings_expanded: "⭐ sᴇᴛᴛɪɴɢs ᴡɪʟʟ ʙᴇ ᴇxᴘᴀɴᴅᴇᴅ ɪɴ ғᴜᴛᴜʀᴇ ᴜᴘᴅᴀᴛᴇs!"
-
 whisper_burn_message: "💀🔥 ʙᴜʀɴ ᴀғᴛᴇʀ ʀᴇᴀᴅɪɴɢ sʜᴜʀɪᴋᴇɴ\n\n💌 ғᴏʀ: {0}\n✅ {1} ʀᴇᴀᴅ ᴛʜᴇ ᴡʜɪsᴘᴇʀ"
 whisper_delete_message: "🥷💨 poof! ɴᴏᴛʜɪɴɢ ᴛᴏ sᴇᴇ ʜᴇʀᴇ 👀"
 whisper_reveal_message: '🤫 <a href="tg://user?id={1}">{0}</a> ʀᴇᴀᴅ ᴛʜᴇ sᴇᴄʀᴇᴛ 👀'
-
-# Inline Handler Messages
 whisper_invalid_format_title: "🙈 ғᴏʀᴍᴀᴛ ᴇʀʀᴏʀ"
 whisper_invalid_format_desc: "ɴᴇᴇᴅ ʙᴏᴛʜ ᴍᴇssᴀɢᴇ ᴀɴᴅ ᴛᴀʀɢᴇᴛs!\nᴇxᴀᴍᴘʟᴇ: sᴇᴄʀᴇᴛ ᴍᴇssᴀɢᴇ @username"
 whisper_invalid_format_message: "🙈 **ғᴏʀᴍᴀᴛ ᴇʀʀᴏʀ!**\n\n🥷 ʏᴏᴜ ɴᴇᴇᴅ ʙᴏᴛʜ ᴀ ᴍᴇssᴀɢᴇ ᴀɴᴅ ᴛᴀʀɢᴇᴛs!\n\n✅ **ᴄᴏʀʀᴇᴄᴛ ғᴏʀᴍᴀᴛ:**\n`@ninjasecretbot ʏᴏᴜʀ sᴇᴄʀᴇᴛ ᴍᴇssᴀɢᴇ @username`\n`@ninjasecretbot ʏᴏᴜʀ sᴇᴄʀᴇᴛ ᴍᴇssᴀɢᴇ 123456789`\n\n📝 **ᴇxᴀᴍᴘʟᴇs:**\n• `@ninjasecretbot ᴘɪᴢᴢᴀ ᴘᴀʀᴛʏ ᴛᴏɴɪɢʜᴛ @alice`\n• `@ninjasecretbot ᴍᴇᴇᴛɪɴɢ ᴀᴛ 3ᴘᴍ @bob,@charlie`\n• `@ninjasecretbot ᴄᴏɴғɪᴅᴇɴᴛɪᴀʟ ɪɴғᴏ @boss !reveal`\n• `@ninjasecretbot ᴘᴀʀᴛʏ ᴀᴛ 8ᴘᴍ @friends !t:3600`\n• `@ninjasecretbot ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ @all !v`\n\n⭐ ᴘʟᴇᴀsᴇ ᴛʀʏ ᴀɢᴀɪɴ!"
 whisper_try_again: "⚡ ᴛʀʏ ᴀɢᴀɪɴ"
-
 whisper_no_targets_title: "🙈 ɴᴏ ᴠᴀʟɪᴅ ᴛᴀʀɢᴇᴛs"
 whisper_no_targets_desc: "ᴄᴀɴɴᴏᴛ ғɪɴᴅ ᴀɴʏ ᴠᴀʟɪᴅ ᴛᴀʀɢᴇᴛs!\nᴄʜᴇᴄᴋ ᴜsᴇʀɴᴀᴍᴇs ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ."
 whisper_no_targets_message: "🙈 **ɴᴏ ᴠᴀʟɪᴅ ᴛᴀʀɢᴇᴛs ғᴏᴜɴᴅ!**\n\n🥷 ᴄᴀɴɴᴏᴛ ғɪɴᴅ ᴀɴʏ ᴠᴀʟɪᴅ ᴜsᴇʀs ᴛᴏ sᴇɴᴅ ᴛᴏ!\n\n💡 **ᴛɪᴘs:**\n• ᴍᴀᴋᴇ sᴜʀᴇ ᴜsᴇʀɴᴀᴍᴇs ᴇxɪsᴛ: `@alice`\n• ᴜsᴇ ᴄᴏᴍᴍᴀs ғᴏʀ ᴍᴜʟᴛɪᴘʟᴇ: `@bob,@charlie`\n• ᴜsᴇ `@all` ᴏʀ `@everyone` ғᴏʀ ᴇᴠᴇʀʏᴏɴᴇ\n• ʀᴇᴍᴏᴠᴇ ᴛʜᴇ @ sʏᴍʙᴏʟ ɪs ᴏᴘᴛɪᴏɴᴀʟ\n\n📝 **ᴇxᴀᴍᴘʟᴇs:**\n• `@ninjasecretbot sᴇᴄʀᴇᴛ @validusername`\n• `@ninjasecretbot ɴᴇᴡs @user1,@user2`\n• `@ninjasecretbot ᴀɴɴᴏᴜɴᴄᴇᴍᴇɴᴛ @all`\n\n⭐ ᴛʀʏ ᴡɪᴛʜ ᴠᴀʟɪᴅ ᴜsᴇʀɴᴀᴍᴇs!"
-
 whisper_message_too_long_title: "🙈 ᴍᴇssᴀɢᴇ ᴛᴏᴏ ʟᴏɴɢ!"
 whisper_message_too_long_desc: "ʏᴏᴜʀ ᴍᴇssᴀɢᴇ ɪs {0} ᴄʜᴀʀᴀᴄᴛᴇʀs, ʙᴜᴛ ᴍᴀx ɪs {1}. ᴘʟᴇᴀsᴇ sʜᴏʀᴛᴇɴ ɪᴛ!"
 whisper_message_too_long_message: "🙈 **ᴍᴇssᴀɢᴇ ᴛᴏᴏ ʟᴏɴɢ!**\n\n🥷 ʏᴏᴜʀ sᴇᴄʀᴇᴛ ᴍᴇssᴀɢᴇ ɪs **{0} ᴄʜᴀʀᴀᴄᴛᴇʀs** ʟᴏɴɢ, ʙᴜᴛ ᴛʜᴇ ᴍᴀxɪᴍᴜᴍ ᴀʟʟᴏᴡᴇᴅ ɪs **{1} ᴄʜᴀʀᴀᴄᴛᴇʀs**.\n\n📏 **ᴘʟᴇᴀsᴇ ʀᴇᴅᴜᴄᴇ ʏᴏᴜʀ ᴍᴇssᴀɢᴇ ʙʏ {2} ᴄʜᴀʀᴀᴄᴛᴇʀs.**\n\n💡 **ᴛɪᴘs ғᴏʀ sʜᴏʀᴛᴇʀ sᴇᴄʀᴇᴛs:**\n• ᴜsᴇ ᴀʙʙʀᴇᴠɪᴀᴛɪᴏɴs ᴡʜᴇʀᴇ ᴘᴏssɪʙʟᴇ\n• ʀᴇᴍᴏᴠᴇ ᴜɴɴᴇᴄᴇssᴀʀʏ ᴡᴏʀᴅs\n• sᴘʟɪᴛ ɪɴᴛᴏ ᴍᴜʟᴛɪᴘʟᴇ ᴡʜɪsᴘᴇʀs ɪғ ɴᴇᴇᴅᴇᴅ\n\n⭐ ᴛʀʏ ᴀɢᴀɪɴ ᴡɪᴛʜ ᴀ sʜᴏʀᴛᴇʀ ᴍᴇssᴀɢᴇ!"
 whisper_try_shorter: "⚡ ᴛʀʏ sʜᴏʀᴛᴇʀ ᴍᴇssᴀɢᴇ"
-
 whisper_something_wrong_title: "🙈 sᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ"
 whisper_something_wrong_desc: "ᴀɴ ᴇʀʀᴏʀ ᴏᴄᴄᴜʀʀᴇᴅ. ᴘʟᴇᴀsᴇ ᴛʀʏ ᴀɢᴀɪɴ!"
 whisper_something_wrong_message: "🙈 **ᴇʀʀᴏʀ!**\n\n🥷 sᴏᴍᴇᴛʜɪɴɢ ᴡᴇɴᴛ ᴡʀᴏɴɢ ᴡʜɪʟᴇ ᴘʀᴏᴄᴇssɪɴɢ ʏᴏᴜʀ sᴇᴄʀᴇᴛ.\n\n🔄 **ᴘʟᴇᴀsᴇ ᴛʀʏ ᴀɢᴀɪɴ!**\n\nɪғ ᴛʜᴇ ᴘʀᴏʙʟᴇᴍ ᴄᴏɴᴛɪɴᴜᴇs, ᴄᴏɴᴛᴀᴄᴛ sᴜᴘᴘᴏʀᴛ.\n\n⭐ ᴛʜᴀɴᴋ ʏᴏᴜ ғᴏʀ ʏᴏᴜʀ ᴘᴀᴛɪᴇɴᴄᴇ!"
-
-# Recent Targets Messages
 whisper_recent_secret_for: "🤫 sᴇᴄʀᴇᴛ ғᴏʀ {0}"
 whisper_recent_click_desc: "ᴄʟɪᴄᴋ ᴛᴏ sᴇɴᴅ sᴇᴄʀᴇᴛ ᴛᴏ ᴛʜɪs ʀᴇᴄᴇɴᴛ ᴛᴀʀɢᴇᴛ"
 whisper_recent_secret_message: "🤫 **sᴇᴄʀᴇᴛ sʜᴜʀɪᴋᴇɴ** 🥷\n💌 **ғᴏʀ:** {0}"

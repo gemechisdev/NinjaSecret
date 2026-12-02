@@ -1,29 +1,14 @@
-HELP_1 = """<b><u>Chat control commands:</b></u>
+"""Help texts for the NinjaSecret bot.
 
-<b>Forwarding:</b>
-/forward [enable/disable/allow/block] — control who can forward messages in the chat
-/forwardstatus — show the current forwarding settings
-
-<b>Links:</b>
-/links [enable/disable/allow/block] — control who can share links in the chat
-/linksstatus — show the current link settings
-
-<b>Slowmode:</b>
-/slowmode [enable/disable] [seconds] — control how fast people can spam
-/slowmodestatus — check the slowmode settings
+Group-management features (chat control, auth, gban, autopromote, advanced,
+utility) have been dropped — this is a whisper/secret-message bot, not a group
+manager. Only the help sections that map to features still present are kept.
+All text is rendered in the 𝚏𝚘𝚗𝚝 style via strings.font.mbold.
 """
+from strings.font import safe_mbold as mbold
 
-HELP_2 = """
-<b><u>Authorized users:</b></u>
-
-Authorized users get to use the bot's admin commands without actually being an admin in the chat.
-
-/auth [username/user_id] — add someone to the authorized list
-/unauth [username/user_id] — remove someone from the authorized list
-/authusers — show who's currently authorized in this group
-"""
-
-HELP_3 = """
+# H_B_3 -> broadcast (sudo)
+HELP_3 = mbold("""
 <b><u>Broadcast</b></u> (sudo users only)
 
 /broadcast [message or reply to a message] — send a message to every chat the bot's in.
@@ -36,18 +21,20 @@ HELP_3 = """
 <b>-nobot</b> — skip the bot, only send from the assistant
 
 <b>Example:</b> <code>/broadcast -user -assistant -pin testing broadcast</code>
-"""
+""")
 
-HELP_4 = """<b><u>Chat blacklist</b></u> (sudo users only)
+# H_B_4 -> blacklist (bot-specific)
+HELP_4 = mbold("""<b><u>Chat blacklist</b></u> (sudo users only)
 
 Keep certain chats from using the bot.
 
 /blacklistchat [chat ID] — block a chat from using the bot
 /whitelistchat [chat ID] — allow a blacklisted chat back in
 /blacklistedchat — see all the blacklisted chats
-"""
+""")
 
-HELP_5 = """
+# H_B_5 -> block users (bot access)
+HELP_5 = mbold("""
 <b><u>Blocked users</b></u> (sudo users only)
 
 Once someone's blocked, the bot just ignores them — they can't use any commands.
@@ -55,28 +42,10 @@ Once someone's blocked, the bot just ignores them — they can't use any command
 /block [username or reply to a user] — block someone from the bot
 /unblock [username or reply to a user] — unblock them
 /blockedusers — see the list of blocked users
-"""
+""")
 
-HELP_6 = """<b><u>Autopromote commands:</b></u>
-
-<b>Autopromote:</b>
-/autopromote or /apromote — turn on autopromote for a user
-/toggleautopromote or /tap — flip autopromote on/off
-/autopromotestatus or /aps — check autopromote status
-
-<b>System:</b>
-/autoend — start an auto end stream (sudo only)
-"""
-
-HELP_7 = """
-<b><u>Global ban</b></u> (sudo users only)
-
-/gban [username or reply to a user] — ban someone from every chat the bot's in and block them from the bot
-/ungban [username or reply to a user] — unban a globally banned user
-/gbannedusers — see who's currently globally banned
-"""
-
-HELP_8 = """<b><u>Language & settings:</b></u>
+# H_B_8 -> language & settings
+HELP_8 = mbold("""<b><u>Language & settings:</b></u>
 
 <b>Language:</b>
 /lang or /setlang or /language — change the bot's language
@@ -84,9 +53,10 @@ HELP_8 = """<b><u>Language & settings:</b></u>
 <b>User info:</b>
 /id — get the current chat or user ID
 /info or /userinfo — look up someone's details
-"""
+""")
 
-HELP_9 = """
+# H_B_9 -> maintenance (ops)
+HELP_9 = mbold("""
 <b><u>Maintenance mode</b></u> (sudo users only)
 
 /logs — pull up the bot's logs
@@ -94,9 +64,10 @@ HELP_9 = """
 /logger [enable/disable] — turn logging on or off
 
 /maintenance [enable/disable] — put the bot into (or out of) maintenance mode
-"""
+""")
 
-HELP_10 = """
+# H_B_10 -> ping & stats
+HELP_10 = mbold("""
 <b><u>Ping & stats:</b></u>
 
 /start — start the bot
@@ -105,9 +76,10 @@ HELP_10 = """
 /ping — show the bot's ping and system stats
 
 /stats — show the overall stats for the bot
-"""
+""")
 
-HELP_11 = """<b><u>System management:</b></u>
+# H_B_11 -> system management
+HELP_11 = mbold("""<b><u>System management:</b></u>
 
 <b>System commands (sudo only):</b>
 /restart — restart the bot
@@ -116,26 +88,29 @@ HELP_11 = """<b><u>System management:</b></u>
 
 <b>System status:</b>
 /cookies — manage cookies
-"""
+""")
 
-HELP_12 = """<b><u>Sudo management:</b></u>
+# H_B_12 -> sudo management
+HELP_12 = mbold("""<b><u>Sudo management:</b></u>
 
 <b>Sudo commands (owner only):</b>
 /addsudo — add a user to the sudo list
 /delsudo or /rmsudo — remove a user from the sudo list
 /sudolist or /listsudo or /sudoers — see the sudo list
-"""
+""")
 
-HELP_13 = """<b><u>Bot info:</b></u>
+# H_B_13 -> bot info
+HELP_13 = mbold("""<b><u>Bot info:</b></u>
 
 <b>Basic commands:</b>
 /start — start the bot
 /help — open the help menu
 /ping or /alive — check if the bot's alive
 /stats or /gstats — see the bot's stats
-"""
+""")
 
-HELP_14 = """<b><u>Advanced features</b></u>
+# H_B_14 -> advanced (kept: maintenance + logger + mongo)
+HELP_14 = mbold("""<b><u>Advanced features</b></u>
 
 <b>System:</b>
 /maintenance — turn maintenance mode on/off (owner only)
@@ -143,13 +118,16 @@ HELP_14 = """<b><u>Advanced features</b></u>
 
 <b>Database:</b>
 /mongochk — check the MongoDB connection
-"""
+""")
 
-HELP_15 = """<b><u>Utility commands:</b></u>
+# H_B_15 -> utility (kept: slowmode cleanup is gone, so just a note)
+HELP_15 = mbold("""<b><u>Utility commands:</b></u>
 
-<b>Database cleanup:</b>
-/cleanup_slowmode — wipe old slowmode entries (owner only)
+More features on the way...
+""")
 
-<b>More:</b>
-more features on the way...
-"""
+# Backwards-compat aliases used by the help handler (kept sections only)
+HELP_1 = HELP_10   # "hb1"
+HELP_2 = HELP_8    # "hb2"
+HELP_6 = HELP_9    # "hb6"
+HELP_7 = HELP_14   # "hb7"

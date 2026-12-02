@@ -97,7 +97,9 @@ async def helper_cb(client, CallbackQuery, _):
     cb = callback_data.split(None, 1)[1]
     keyboard = help_back_markup(_)
 
-    # Handle all help sections with proper error handling
+    # Handle all help sections with proper error handling. Only the sections
+    # that map to features still present in this bot (group-management
+    # sections were dropped).
     help_sections = {
         "hb1": helpers.HELP_1,
         "hb2": helpers.HELP_2,
@@ -144,11 +146,16 @@ async def helper_cb(client, CallbackQuery, _):
 
 @app.on_callback_query(filters.regex("mbot_cb") & ~BANNED_USERS)
 async def helper_cb(client, CallbackQuery):
+    chat_id = CallbackQuery.message.chat.id
+    language = await get_lang(chat_id)
+    _ = get_string(language)
+    keyboard = help_pannel(_, True)
     try:
-        await CallbackQuery.edit_message_text(Helper.HELP_M, reply_markup=InlineKeyboardMarkup(BUTTONS.MBUTTON))
+        await CallbackQuery.edit_message_text(
+            _["help_1"].format(SUPPORT_CHAT), reply_markup=keyboard
+        )
     except MessageNotModified:
-        # Message content is the same, no need to edit
-        logger.debug("Main help message content unchanged, skipping edit")
+        logger.debug("Help message content unchanged, skipping mbot_cb back button")
     except Exception as e:
         logger.error(f"Error displaying main help: {str(e)}")
 
@@ -187,49 +194,24 @@ async def on_back_button(client, CallbackQuery):
 async def mb_plugin_button(client, CallbackQuery):
     callback_data = CallbackQuery.data.strip()
     cb = callback_data.split(None, 1)[1]
-    keyboard = InlineKeyboardMarkup([[InlineKeyboardButton("ʙᴀᴄᴋ", callback_data=f"mbot_cb")]])
+    chat_id = CallbackQuery.message.chat.id
+    language = await get_lang(chat_id)
+    _ = get_string(language)
+    keyboard = help_pannel(_, True)
 
     if cb == "Okieeeeee":
         try:
-            await CallbackQuery.edit_message_text(f"`something errors`",reply_markup=keyboard,parse_mode=enums.ParseMode.MARKDOWN)
+            await CallbackQuery.edit_message_text(_["general_2"], reply_markup=keyboard)
         except MessageNotModified:
-            logger.debug("Error message content unchanged, skipping edit")
+            logger.debug("Content unchanged, skipping mplus Okieeeeee")
     else:
+        logger.warning(f"Unknown mplus section: '{cb}', returning to help")
         try:
-            # Get the help text from Helper class
-            help_text = getattr(Helper, cb, None)
-            if help_text:
-                try:
-                    await CallbackQuery.edit_message_text(help_text, reply_markup=keyboard)
-                except MessageNotModified:
-                    logger.debug(f"Help section '{cb}' content unchanged, skipping edit")
-            else:
-                # Log the missing help section
-                logger.warning(f"Help section '{cb}' not found in Helper class")
-                # Handle case where help section doesn't exist
-                error_msg = f"Help section '{cb}' not found. Please try again later."
-                try:
-                    await CallbackQuery.edit_message_text(error_msg, reply_markup=keyboard)
-                except MessageNotModified:
-                    logger.debug("Error message content unchanged, skipping edit")
-        except AttributeError as e:
-            # Log the specific attribute error
-            logger.error(f"AttributeError in help section '{cb}': {str(e)}")
-            # Handle missing attributes gracefully
-            error_msg = f"Help section '{cb}' is not available. Please try another section."
-            try:
-                await CallbackQuery.edit_message_text(error_msg, reply_markup=keyboard)
-            except MessageNotModified:
-                logger.debug("Error message content unchanged, skipping edit")
-        except Exception as e:
-            # Log the error for debugging
-            logger.error(f"Error loading help section '{cb}': {str(e)}")
-            # Handle any errors gracefully
-            error_msg = f"Error loading help section '{cb}'. Please try again later."
-            try:
-                await CallbackQuery.edit_message_text(error_msg, reply_markup=keyboard)
-            except MessageNotModified:
-                logger.debug("Error message content unchanged, skipping edit")
+            await CallbackQuery.edit_message_text(
+                _["help_1"].format(SUPPORT_CHAT), reply_markup=keyboard
+            )
+        except MessageNotModified:
+            logger.debug("Help content unchanged, skipping mplus fallback")
 
 
 @app.on_callback_query(filters.regex("^close$") & ~BANNED_USERS)
